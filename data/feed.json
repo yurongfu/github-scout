@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "repos": [
     {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 598,
-      "language": "Python",
-      "categories": [
-        "agents",
-        "tools"
-      ],
-      "score": 65.1,
-      "summary": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "OfficialAtone/jenny-mod-enhanced-edition",
-      "html_url": "https://github.com/OfficialAtone/jenny-mod-enhanced-edition",
-      "description": "Unofficial Enhanced Edition of the Jenny Mod (Fapcraft) for Minecraft Java and Bedrock. Upgraded NPC AI, new interactions, and full compatibility with modern versions.",
-      "stars": 79,
-      "language": "Java",
-      "categories": [
-        "games"
-      ],
-      "score": 61.7,
-      "summary": "Unofficial Enhanced Edition of the Jenny Mod (Fapcraft) for Minecraft Java and Bedrock. Upgraded NPC AI, new interactions, and full compatibility with modern versions.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "flint63-code/gitdesk-windows",
-      "html_url": "https://github.com/flint63-code/gitdesk-windows",
-      "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-      "stars": 372,
-      "language": "C#",
-      "categories": [
-        "tools"
-      ],
-      "score": 58.5,
-      "summary": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "sao-coding/locus",
-      "html_url": "https://github.com/sao-coding/locus",
-      "description": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
-      "stars": 108,
-      "language": "Rust",
-      "categories": [
-        "systems"
-      ],
-      "score": 57.2,
-      "summary": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 759,
-      "language": "JavaScript",
+      "full_name": "khushitheonexai-cloud/events-tracker",
+      "html_url": "https://github.com/khushitheonexai-cloud/events-tracker",
+      "description": "Events Tracker: Team calendar for events, talks and forums",
+      "stars": 209,
+      "language": "HTML",
       "categories": [
         "agents"
       ],
-      "score": 64.3,
-      "summary": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "score": 63.5,
+      "summary": "Events Tracker: Team calendar for events, talks and forums",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "misiek1002/wow-unbot-addon",
+      "html_url": "https://github.com/misiek1002/wow-unbot-addon",
+      "description": "WoW UnBot Addon: Reclaim Your Controls, Forge Your Own Playstyle",
+      "stars": 213,
+      "language": "HTML",
+      "categories": [
+        "games"
+      ],
+      "score": 62.3,
+      "summary": "WoW UnBot Addon: Reclaim Your Controls, Forge Your Own Playstyle",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "hollow-445/windows-keyboard-manager",
+      "html_url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "stars": 1664,
+      "language": "Haskell",
+      "categories": [
+        "tools"
+      ],
+      "score": 60.2,
+      "summary": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "JimLiu/open-artifact",
+      "html_url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 735,
+      "language": "TypeScript",
+      "categories": [
+        "agents"
+      ],
+      "score": 63.3,
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "chongyangzhang92-hub/Sol-Next",
+      "html_url": "https://github.com/chongyangzhang92-hub/Sol-Next",
+      "description": "Fast, token-efficient open-source Android AI Agent (System-0, Rust 2024 + ARM64 ASM + Kotlin, Apache-2.0) — 3.82s cold (-90.7% tokens), 0.145s 0-token replay, 1:1 background virtual display, BYOK/Ollama, Rust MCP server & paper · 极速省Token开源手机智能体(仅Android 10-16)",
+      "stars": 64,
+      "language": "Kotlin",
+      "categories": [
+        "agents"
+      ],
+      "score": 62.2,
+      "summary": "Fast, token-efficient open-source Android AI Agent (System-0, Rust 2024 + ARM64 ASM + Kotlin, Apache-2.0) — 3.82s cold (-90.7% tokens), 0.145s 0-token replay, 1:1 background virtua",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
