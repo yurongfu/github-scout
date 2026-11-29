@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "repos": [
     {
-      "full_name": "khushitheonexai-cloud/events-tracker",
-      "html_url": "https://github.com/khushitheonexai-cloud/events-tracker",
-      "description": "Events Tracker: Team calendar for events, talks and forums",
-      "stars": 209,
-      "language": "HTML",
+      "full_name": "clipy-recorder/clipy",
+      "html_url": "https://github.com/clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 1224,
+      "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 63.5,
-      "summary": "Events Tracker: Team calendar for events, talks and forums",
+      "score": 64.6,
+      "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "misiek1002/wow-unbot-addon",
-      "html_url": "https://github.com/misiek1002/wow-unbot-addon",
-      "description": "WoW UnBot Addon: Reclaim Your Controls, Forge Your Own Playstyle",
-      "stars": 213,
-      "language": "HTML",
+      "full_name": "quangchav3z/godot-mono",
+      "html_url": "https://github.com/quangchav3z/godot-mono",
+      "description": "Godot Mono: C# game development engine for Windows 10/11, with C# scripting support, .NET runtime integration, scene system and export templates for indie game developers building 2D and 3D projects.",
+      "stars": 74,
+      "language": "Rust",
       "categories": [
         "games"
       ],
-      "score": 62.3,
-      "summary": "WoW UnBot Addon: Reclaim Your Controls, Forge Your Own Playstyle",
+      "score": 61.5,
+      "summary": "Godot Mono: C# game development engine for Windows 10/11, with C# scripting support, .NET runtime integration, scene system and export templates for indie game developers building ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "hollow-445/windows-keyboard-manager",
-      "html_url": "https://github.com/hollow-445/windows-keyboard-manager",
-      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-      "stars": 1664,
-      "language": "Haskell",
+      "full_name": "beautifulrem/tdl-next",
+      "html_url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "stars": 966,
+      "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 60.2,
-      "summary": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "score": 59.5,
+      "summary": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "JimLiu/open-artifact",
-      "html_url": "https://github.com/JimLiu/open-artifact",
-      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "stars": 735,
-      "language": "TypeScript",
+      "full_name": "wispbyte-28/mesh-network-vpn-windows",
+      "html_url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
+      "description": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
+      "stars": 74,
+      "language": "C++",
       "categories": [
-        "agents"
+        "systems"
       ],
-      "score": 63.3,
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs",
+      "score": 58.0,
+      "summary": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "chongyangzhang92-hub/Sol-Next",
-      "html_url": "https://github.com/chongyangzhang92-hub/Sol-Next",
-      "description": "Fast, token-efficient open-source Android AI Agent (System-0, Rust 2024 + ARM64 ASM + Kotlin, Apache-2.0) — 3.82s cold (-90.7% tokens), 0.145s 0-token replay, 1:1 background virtual display, BYOK/Ollama, Rust MCP server & paper · 极速省Token开源手机智能体(仅Android 10-16)",
-      "stars": 64,
-      "language": "Kotlin",
+      "full_name": "sresarehumantoo/ARTEX-CC",
+      "html_url": "https://github.com/sresarehumantoo/ARTEX-CC",
+      "description": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+      "stars": 377,
+      "language": "Go",
       "categories": [
         "agents"
       ],
-      "score": 62.2,
-      "summary": "Fast, token-efficient open-source Android AI Agent (System-0, Rust 2024 + ARM64 ASM + Kotlin, Apache-2.0) — 3.82s cold (-90.7% tokens), 0.145s 0-token replay, 1:1 background virtua",
+      "score": 63.8,
+      "summary": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
