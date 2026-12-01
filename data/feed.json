@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "repos": [
     {
-      "full_name": "clipy-recorder/clipy",
-      "html_url": "https://github.com/clipy-recorder/clipy",
-      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "stars": 1224,
-      "language": "Rust",
+      "full_name": "jackson-cmd/risk-aware-trading-agents",
+      "html_url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+      "description": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单",
+      "stars": 512,
+      "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 64.6,
-      "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "score": 63.1,
+      "summary": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "quangchav3z/godot-mono",
-      "html_url": "https://github.com/quangchav3z/godot-mono",
-      "description": "Godot Mono: C# game development engine for Windows 10/11, with C# scripting support, .NET runtime integration, scene system and export templates for indie game developers building 2D and 3D projects.",
-      "stars": 74,
-      "language": "Rust",
+      "full_name": "francosae/maneki-vfx",
+      "html_url": "https://github.com/francosae/maneki-vfx",
+      "description": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
+      "stars": 43,
+      "language": "GDScript",
       "categories": [
         "games"
       ],
-      "score": 61.5,
-      "summary": "Godot Mono: C# game development engine for Windows 10/11, with C# scripting support, .NET runtime integration, scene system and export templates for indie game developers building ",
+      "score": 61.6,
+      "summary": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "beautifulrem/tdl-next",
-      "html_url": "https://github.com/beautifulrem/tdl-next",
-      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "stars": 966,
-      "language": "Rust",
+      "full_name": "Ivory-73/cyberpunk-2077-modding-framework",
+      "html_url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
+      "description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
+      "stars": 901,
+      "language": "C++",
       "categories": [
         "tools"
       ],
-      "score": 59.5,
-      "summary": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "score": 61.4,
+      "summary": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "wispbyte-28/mesh-network-vpn-windows",
-      "html_url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
-      "description": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
-      "stars": 74,
-      "language": "C++",
-      "categories": [
-        "systems"
-      ],
-      "score": 58.0,
-      "summary": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "sresarehumantoo/ARTEX-CC",
-      "html_url": "https://github.com/sresarehumantoo/ARTEX-CC",
-      "description": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
-      "stars": 377,
-      "language": "Go",
+      "full_name": "jackson-cmd/zeus-options-terminal",
+      "html_url": "https://github.com/jackson-cmd/zeus-options-terminal",
+      "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
+      "stars": 405,
+      "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 63.8,
-      "summary": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+      "score": 62.4,
+      "summary": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Be",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "hovocope135-tech/DSH-projects",
+      "html_url": "https://github.com/hovocope135-tech/DSH-projects",
+      "description": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
+      "stars": 596,
+      "language": "JavaScript",
+      "categories": [
+        "agents"
+      ],
+      "score": 62.2,
+      "summary": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
