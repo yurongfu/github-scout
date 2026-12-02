@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "repos": [
     {
-      "full_name": "jackson-cmd/risk-aware-trading-agents",
-      "html_url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
-      "description": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单",
-      "stars": 512,
-      "language": "Python",
-      "categories": [
-        "agents"
-      ],
-      "score": 63.1,
-      "summary": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "francosae/maneki-vfx",
-      "html_url": "https://github.com/francosae/maneki-vfx",
-      "description": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
-      "stars": 43,
-      "language": "GDScript",
-      "categories": [
-        "games"
-      ],
-      "score": 61.6,
-      "summary": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "Ivory-73/cyberpunk-2077-modding-framework",
-      "html_url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
-      "description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
-      "stars": 901,
-      "language": "C++",
-      "categories": [
-        "tools"
-      ],
-      "score": 61.4,
-      "summary": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "jackson-cmd/zeus-options-terminal",
-      "html_url": "https://github.com/jackson-cmd/zeus-options-terminal",
-      "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
-      "stars": 405,
-      "language": "Python",
-      "categories": [
-        "agents"
-      ],
-      "score": 62.4,
-      "summary": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Be",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "hovocope135-tech/DSH-projects",
-      "html_url": "https://github.com/hovocope135-tech/DSH-projects",
-      "description": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
-      "stars": 596,
+      "full_name": "mocasus/unprompted",
+      "html_url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "stars": 516,
       "language": "JavaScript",
       "categories": [
         "agents"
       ],
-      "score": 62.2,
-      "summary": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what ",
+      "score": 66.3,
+      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven",
+      "html_url": "https://github.com/Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven",
+      "description": "Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.",
+      "stars": 177,
+      "language": "HTML",
+      "categories": [
+        "games"
+      ],
+      "score": 61.2,
+      "summary": "Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Wangdev0/ebti",
+      "html_url": "https://github.com/Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "stars": 1160,
+      "language": "TypeScript",
+      "categories": [
+        "tools"
+      ],
+      "score": 59.9,
+      "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "atharhive/Mina",
+      "html_url": "https://github.com/atharhive/Mina",
+      "description": "Offline-first emergency reporting on one small server. Described in Lean 4, generated into C, running on io_uring and SQLite. 200,000+ simulated users on 1 vCPU and 2 GB.",
+      "stars": 22,
+      "language": "C",
+      "categories": [
+        "systems"
+      ],
+      "score": 55.6,
+      "summary": "Offline-first emergency reporting on one small server. Described in Lean 4, generated into C, running on io_uring and SQLite. 200,000+ simulated users on 1 vCPU and 2 GB.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "sherwinvishesh/clara",
+      "html_url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "stars": 674,
+      "language": "TypeScript",
+      "categories": [
+        "agents",
+        "tools"
+      ],
+      "score": 65.1,
+      "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
