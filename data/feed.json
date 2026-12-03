@@ -1,75 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "repos": [
     {
-      "full_name": "mocasus/unprompted",
-      "html_url": "https://github.com/mocasus/unprompted",
-      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": 516,
-      "language": "JavaScript",
+      "full_name": "wrong-nebula/forma",
+      "html_url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 3726,
+      "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 66.3,
-      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "score": 67.4,
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven",
-      "html_url": "https://github.com/Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven",
-      "description": "Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.",
-      "stars": 177,
-      "language": "HTML",
+      "full_name": "VarnishSailmaker/jenny-mod-minecraft",
+      "html_url": "https://github.com/VarnishSailmaker/jenny-mod-minecraft",
+      "description": "Download Jenny Mod Minecraft for Java and Bedrock. Get new characters, gameplay features, installation guide, and safe working mod files.",
+      "stars": 169,
+      "language": "Java",
       "categories": [
         "games"
       ],
-      "score": 61.2,
-      "summary": "Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.",
+      "score": 62.7,
+      "summary": "Download Jenny Mod Minecraft for Java and Bedrock. Get new characters, gameplay features, installation guide, and safe working mod files.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Wangdev0/ebti",
-      "html_url": "https://github.com/Wangdev0/ebti",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "stars": 1160,
-      "language": "TypeScript",
+      "full_name": "itsthecsguy/ratchet",
+      "html_url": "https://github.com/itsthecsguy/ratchet",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "stars": 377,
+      "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 59.9,
-      "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "score": 57.8,
+      "summary": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "atharhive/Mina",
-      "html_url": "https://github.com/atharhive/Mina",
-      "description": "Offline-first emergency reporting on one small server. Described in Lean 4, generated into C, running on io_uring and SQLite. 200,000+ simulated users on 1 vCPU and 2 GB.",
-      "stars": 22,
-      "language": "C",
-      "categories": [
-        "systems"
-      ],
-      "score": 55.6,
-      "summary": "Offline-first emergency reporting on one small server. Described in Lean 4, generated into C, running on io_uring and SQLite. 200,000+ simulated users on 1 vCPU and 2 GB.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "sherwinvishesh/clara",
-      "html_url": "https://github.com/sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "stars": 674,
-      "language": "TypeScript",
+      "full_name": "microsoft/FreeHand",
+      "html_url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "stars": 928,
+      "language": "Python",
       "categories": [
         "agents",
         "tools"
       ],
-      "score": 65.1,
-      "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "score": 63.3,
+      "summary": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. Wi",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "html_url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
+      "stars": 1019,
+      "language": "HTML",
+      "categories": [
+        "games"
+      ],
+      "score": 62.1,
+      "summary": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 tr",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
