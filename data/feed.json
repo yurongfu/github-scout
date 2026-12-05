@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "repos": [
     {
-      "full_name": "openartifactsai/open-artifacts",
-      "html_url": "https://github.com/openartifactsai/open-artifacts",
-      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "stars": 1001,
-      "language": "TypeScript",
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "stars": 867,
+      "language": "",
       "categories": [
         "agents"
       ],
-      "score": 62.7,
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs",
+      "score": 67.4,
+      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Haoo-7/BD2VoiceRestore",
-      "html_url": "https://github.com/Haoo-7/BD2VoiceRestore",
-      "description": "Brown Dust 2 (3.5th Anniversary PC Client) BepInEx 5 plugin to restore original voices while keeping R18 visuals, with native in-game Settings UI switcher.",
-      "stars": 44,
-      "language": "C#",
+      "full_name": "FuchsiaLarva/jenny-mod-legacy-archive",
+      "html_url": "https://github.com/FuchsiaLarva/jenny-mod-legacy-archive",
+      "description": "Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.",
+      "stars": 54,
+      "language": "Java",
       "categories": [
         "games"
       ],
-      "score": 61.0,
-      "summary": "Brown Dust 2 (3.5th Anniversary PC Client) BepInEx 5 plugin to restore original voices while keeping R18 visuals, with native in-game Settings UI switcher.",
+      "score": 60.7,
+      "summary": "Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "contrastdata/lakeserve",
-      "html_url": "https://github.com/contrastdata/lakeserve",
-      "description": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
-      "stars": 102,
-      "language": "Rust",
-      "categories": [
-        "systems"
-      ],
-      "score": 59.0,
-      "summary": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "NinjaStation/phonebox-pro",
-      "html_url": "https://github.com/NinjaStation/phonebox-pro",
-      "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
-      "stars": 214,
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "stars": 885,
       "language": "",
       "categories": [
         "tools"
       ],
-      "score": 57.8,
-      "summary": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows ",
+      "score": 59.6,
+      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "infinitary-labs/infinitary-apps",
-      "html_url": "https://github.com/infinitary-labs/infinitary-apps",
-      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-      "stars": 712,
+      "full_name": "tobitears/ai-app-builder",
+      "html_url": "https://github.com/tobitears/ai-app-builder",
+      "description": "AI App Builder: Ideas into Web Apps with AI",
+      "stars": 120,
+      "language": "HTML",
+      "categories": [
+        "systems"
+      ],
+      "score": 57.8,
+      "summary": "AI App Builder: Ideas into Web Apps with AI",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "meka-im/google-trends-for-agent",
+      "html_url": "https://github.com/meka-im/google-trends-for-agent",
+      "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "stars": 259,
       "language": "TypeScript",
       "categories": [
-        "agents"
+        "agents",
+        "tools"
       ],
-      "score": 62.7,
-      "summary": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "score": 63.1,
+      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
