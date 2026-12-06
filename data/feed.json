@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "repos": [
     {
-      "full_name": "okimesem1983/blender-ai-mcp-addon",
-      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": 867,
-      "language": "",
+      "full_name": "xintu1314/screenbench",
+      "html_url": "https://github.com/xintu1314/screenbench",
+      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "stars": 269,
+      "language": "HTML",
       "categories": [
         "agents"
       ],
-      "score": 67.4,
-      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D",
+      "score": 63.3,
+      "summary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "FuchsiaLarva/jenny-mod-legacy-archive",
-      "html_url": "https://github.com/FuchsiaLarva/jenny-mod-legacy-archive",
-      "description": "Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.",
-      "stars": 54,
-      "language": "Java",
+      "full_name": "HAL-XP/halxp-voice-gamemaster",
+      "html_url": "https://github.com/HAL-XP/halxp-voice-gamemaster",
+      "description": "A voiced AI game master for tabletop RPG nights at home: Claude runs the game, speaks every NPC, and keeps the rules on a tactical map with 3D figurines (5e-compatible, SRD 5.2.1)",
+      "stars": 32,
+      "language": "Python",
       "categories": [
         "games"
       ],
-      "score": 60.7,
-      "summary": "Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.",
+      "score": 60.1,
+      "summary": "A voiced AI game master for tabletop RPG nights at home: Claude runs the game, speaks every NPC, and keeps the rules on a tactical map with 3D figurines (5e-compatible, SRD 5.2.1)",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
-      "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "stars": 885,
+      "full_name": "CityChampionBoutique/orca-community",
+      "html_url": "https://github.com/CityChampionBoutique/orca-community",
+      "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
+      "stars": 207,
       "language": "",
       "categories": [
         "tools"
       ],
-      "score": 59.6,
-      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "score": 58.0,
+      "summary": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "tobitears/ai-app-builder",
-      "html_url": "https://github.com/tobitears/ai-app-builder",
-      "description": "AI App Builder: Ideas into Web Apps with AI",
-      "stars": 120,
-      "language": "HTML",
+      "full_name": "hanxiao/low-budget-high-performance",
+      "html_url": "https://github.com/hanxiao/low-budget-high-performance",
+      "description": "Teach your RSI agent to run the strongest open-weight baseline on the cheapest GPU (151 verified deploy recipes across LLM, Image, Video, Audio + remote MCP)",
+      "stars": 25,
+      "language": "TypeScript",
       "categories": [
         "systems"
       ],
-      "score": 57.8,
-      "summary": "AI App Builder: Ideas into Web Apps with AI",
+      "score": 57.9,
+      "summary": "Teach your RSI agent to run the strongest open-weight baseline on the cheapest GPU (151 verified deploy recipes across LLM, Image, Video, Audio + remote MCP)",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "meka-im/google-trends-for-agent",
-      "html_url": "https://github.com/meka-im/google-trends-for-agent",
-      "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "stars": 259,
-      "language": "TypeScript",
+      "full_name": "zou172866/Antigravity-agy-dart",
+      "html_url": "https://github.com/zou172866/Antigravity-agy-dart",
+      "description": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.",
+      "stars": 350,
+      "language": "JavaScript",
       "categories": [
-        "agents",
-        "tools"
+        "agents"
       ],
-      "score": 63.1,
-      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "score": 61.3,
+      "summary": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
