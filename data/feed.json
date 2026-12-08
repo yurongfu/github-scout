@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "repos": [
     {
-      "full_name": "xintu1314/screenbench",
-      "html_url": "https://github.com/xintu1314/screenbench",
-      "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-      "stars": 269,
-      "language": "HTML",
+      "full_name": "wrong-nebula/sculta",
+      "html_url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 12916,
+      "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 63.3,
-      "summary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "score": 67.2,
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "HAL-XP/halxp-voice-gamemaster",
-      "html_url": "https://github.com/HAL-XP/halxp-voice-gamemaster",
-      "description": "A voiced AI game master for tabletop RPG nights at home: Claude runs the game, speaks every NPC, and keeps the rules on a tactical map with 3D figurines (5e-compatible, SRD 5.2.1)",
-      "stars": 32,
-      "language": "Python",
+      "full_name": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
+      "html_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
+      "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
+      "stars": 74,
+      "language": "C",
       "categories": [
         "games"
       ],
-      "score": 60.1,
-      "summary": "A voiced AI game master for tabletop RPG nights at home: Claude runs the game, speaks every NPC, and keeps the rules on a tactical map with 3D figurines (5e-compatible, SRD 5.2.1)",
+      "score": 59.7,
+      "summary": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "CityChampionBoutique/orca-community",
-      "html_url": "https://github.com/CityChampionBoutique/orca-community",
-      "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
-      "stars": 207,
-      "language": "",
+      "full_name": "agnogad/ohmyrust",
+      "html_url": "https://github.com/agnogad/ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "stars": 250,
+      "language": "JavaScript",
       "categories": [
         "tools"
       ],
-      "score": 58.0,
-      "summary": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
+      "score": 58.9,
+      "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "hanxiao/low-budget-high-performance",
-      "html_url": "https://github.com/hanxiao/low-budget-high-performance",
-      "description": "Teach your RSI agent to run the strongest open-weight baseline on the cheapest GPU (151 verified deploy recipes across LLM, Image, Video, Audio + remote MCP)",
-      "stars": 25,
-      "language": "TypeScript",
+      "full_name": "thomaszhang2661/kv4-hopper",
+      "html_url": "https://github.com/thomaszhang2661/kv4-hopper",
+      "description": "vLLM plugin: a 4-bit (NVFP4) KV cache on Hopper that decodes faster than FP8. On H200: 1.63× the KV tokens, 1.12–1.64× faster decode steps at batch ≥ 8 (Llama-3.1-8B). pip install kv4-hopper",
+      "stars": 16,
+      "language": "Python",
       "categories": [
         "systems"
       ],
-      "score": 57.9,
-      "summary": "Teach your RSI agent to run the strongest open-weight baseline on the cheapest GPU (151 verified deploy recipes across LLM, Image, Video, Audio + remote MCP)",
+      "score": 54.6,
+      "summary": "vLLM plugin: a 4-bit (NVFP4) KV cache on Hopper that decodes faster than FP8. On H200: 1.63× the KV tokens, 1.12–1.64× faster decode steps at batch ≥ 8 (Llama-3.1-8B). pip install ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "zou172866/Antigravity-agy-dart",
-      "html_url": "https://github.com/zou172866/Antigravity-agy-dart",
-      "description": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.",
-      "stars": 350,
+      "full_name": "HKUDS/Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 2611,
       "language": "JavaScript",
       "categories": [
         "agents"
       ],
-      "score": 61.3,
-      "summary": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.",
+      "score": 66.8,
+      "summary": "Game-Anything: Play Games. Learn Anything",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
