@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "repos": [
     {
-      "full_name": "wrong-nebula/sculta",
-      "html_url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 12916,
-      "language": "Rust",
+      "full_name": "liebridunin1973/meshmuse",
+      "html_url": "https://github.com/liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "stars": 783,
+      "language": "",
       "categories": [
-        "agents"
+        "agents",
+        "tools"
       ],
-      "score": 67.2,
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "score": 66.0,
+      "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
-      "html_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
-      "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
-      "stars": 74,
-      "language": "C",
+      "full_name": "huangzhuzhu75-bit/game-release-guard",
+      "html_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+      "description": "Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat.",
+      "stars": 82,
+      "language": "Python",
       "categories": [
         "games"
       ],
-      "score": 59.7,
-      "summary": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
+      "score": 60.7,
+      "summary": "Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "agnogad/ohmyrust",
-      "html_url": "https://github.com/agnogad/ohmyrust",
-      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
-      "stars": 250,
-      "language": "JavaScript",
+      "full_name": "veristack-ai/.github",
+      "html_url": "https://github.com/veristack-ai/.github",
+      "description": "Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack.",
+      "stars": 241,
+      "language": "",
       "categories": [
         "tools"
       ],
-      "score": 58.9,
-      "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "score": 58.6,
+      "summary": "Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "thomaszhang2661/kv4-hopper",
-      "html_url": "https://github.com/thomaszhang2661/kv4-hopper",
-      "description": "vLLM plugin: a 4-bit (NVFP4) KV cache on Hopper that decodes faster than FP8. On H200: 1.63× the KV tokens, 1.12–1.64× faster decode steps at batch ≥ 8 (Llama-3.1-8B). pip install kv4-hopper",
-      "stars": 16,
+      "full_name": "mannietech15/system-design-mastery",
+      "html_url": "https://github.com/mannietech15/system-design-mastery",
+      "description": "Ace your system design interview by running the systems, not memorizing diagrams. 26 concepts (rate limiters to Raft to capacity estimation), each about 150 lines of tested, zero-dependency Python, plus 4 end-to-end designs, 11 mock interviews, a 4-week study plan and 208 Anki flashcards.",
+      "stars": 300,
       "language": "Python",
       "categories": [
         "systems"
       ],
-      "score": 54.6,
-      "summary": "vLLM plugin: a 4-bit (NVFP4) KV cache on Hopper that decodes faster than FP8. On H200: 1.63× the KV tokens, 1.12–1.64× faster decode steps at batch ≥ 8 (Llama-3.1-8B). pip install ",
+      "score": 57.9,
+      "summary": "Ace your system design interview by running the systems, not memorizing diagrams. 26 concepts (rate limiters to Raft to capacity estimation), each about 150 lines of tested, zero-d",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "HKUDS/Game-Anything",
-      "html_url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 2611,
-      "language": "JavaScript",
+      "full_name": "EL4CTEO/rust-blender-mcp",
+      "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "stars": 1009,
+      "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 66.8,
-      "summary": "Game-Anything: Play Games. Learn Anything",
+      "score": 65.5,
+      "summary": "Blender MCP, in Rust. 20x faster tool calls.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
