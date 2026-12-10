@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "repos": [
     {
-      "full_name": "liebridunin1973/meshmuse",
-      "html_url": "https://github.com/liebridunin1973/meshmuse",
-      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": 783,
-      "language": "",
+      "full_name": "NVlabs/nanolize",
+      "html_url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "stars": 717,
+      "language": "Python",
       "categories": [
-        "agents",
-        "tools"
+        "agents"
       ],
-      "score": 66.0,
-      "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "score": 63.9,
+      "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "huangzhuzhu75-bit/game-release-guard",
-      "html_url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
-      "description": "Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat.",
-      "stars": 82,
+      "full_name": "NotHGM/save-garage",
+      "html_url": "https://github.com/NotHGM/save-garage",
+      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
+      "stars": 398,
       "language": "Python",
       "categories": [
         "games"
       ],
-      "score": 60.7,
-      "summary": "Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat.",
+      "score": 60.1,
+      "summary": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "veristack-ai/.github",
-      "html_url": "https://github.com/veristack-ai/.github",
-      "description": "Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack.",
-      "stars": 241,
-      "language": "",
+      "full_name": "erkamyaman/sleepytoken",
+      "html_url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": 579,
+      "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 58.6,
-      "summary": "Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack.",
+      "score": 59.1,
+      "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "mannietech15/system-design-mastery",
-      "html_url": "https://github.com/mannietech15/system-design-mastery",
-      "description": "Ace your system design interview by running the systems, not memorizing diagrams. 26 concepts (rate limiters to Raft to capacity estimation), each about 150 lines of tested, zero-dependency Python, plus 4 end-to-end designs, 11 mock interviews, a 4-week study plan and 208 Anki flashcards.",
-      "stars": 300,
-      "language": "Python",
+      "full_name": "ltlkong/NullReader",
+      "html_url": "https://github.com/ltlkong/NullReader",
+      "description": "A Rust-native distributed engine for web crawling and extraction.",
+      "stars": 38,
+      "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 57.9,
-      "summary": "Ace your system design interview by running the systems, not memorizing diagrams. 26 concepts (rate limiters to Raft to capacity estimation), each about 150 lines of tested, zero-d",
+      "score": 56.8,
+      "summary": "A Rust-native distributed engine for web crawling and extraction.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "EL4CTEO/rust-blender-mcp",
-      "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": 1009,
-      "language": "Rust",
+      "full_name": "pyman666/agent-buffer.nvim",
+      "html_url": "https://github.com/pyman666/agent-buffer.nvim",
+      "description": "run agent as a native buffer",
+      "stars": 17,
+      "language": "Lua",
       "categories": [
         "agents"
       ],
-      "score": 65.5,
-      "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+      "score": 60.4,
+      "summary": "run agent as a native buffer",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
