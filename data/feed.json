@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "repos": [
     {
-      "full_name": "NVlabs/nanolize",
-      "html_url": "https://github.com/NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "stars": 717,
+      "full_name": "lifan-builds/poe2brain",
+      "html_url": "https://github.com/lifan-builds/poe2brain",
+      "description": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
+      "stars": 288,
       "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 63.9,
-      "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "score": 63.1,
+      "summary": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 C",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "NotHGM/save-garage",
-      "html_url": "https://github.com/NotHGM/save-garage",
-      "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
-      "stars": 398,
-      "language": "Python",
+      "full_name": "KindStylistString/jenny-mod-official-download",
+      "html_url": "https://github.com/KindStylistString/jenny-mod-official-download",
+      "description": "The official download hub for the Jenny Mod (Fapcraft). Safe, verified files for Minecraft Forge 1.18 - 1.21.11.",
+      "stars": 120,
+      "language": "Java",
       "categories": [
         "games"
       ],
-      "score": 60.1,
-      "summary": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves.",
+      "score": 61.6,
+      "summary": "The official download hub for the Jenny Mod (Fapcraft). Safe, verified files for Minecraft Forge 1.18 - 1.21.11.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "erkamyaman/sleepytoken",
-      "html_url": "https://github.com/erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 579,
-      "language": "Rust",
+      "full_name": "51bodila/all-uncensored-ai",
+      "html_url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 2381,
+      "language": "Python",
       "categories": [
         "tools"
       ],
-      "score": 59.1,
-      "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "score": 60.2,
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "ltlkong/NullReader",
-      "html_url": "https://github.com/ltlkong/NullReader",
-      "description": "A Rust-native distributed engine for web crawling and extraction.",
-      "stars": 38,
-      "language": "Rust",
+      "full_name": "Hazrat-Ali9/Database-Engineering-Security",
+      "html_url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
+      "description": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
+      "stars": 54,
+      "language": "",
       "categories": [
         "systems"
       ],
-      "score": 56.8,
-      "summary": "A Rust-native distributed engine for web crawling and extraction.",
+      "score": 58.6,
+      "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 pow",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "pyman666/agent-buffer.nvim",
-      "html_url": "https://github.com/pyman666/agent-buffer.nvim",
-      "description": "run agent as a native buffer",
-      "stars": 17,
-      "language": "Lua",
+      "full_name": "vyksav/4PlayersCoop",
+      "html_url": "https://github.com/vyksav/4PlayersCoop",
+      "description": "2-4 Player Local Co-op Mod for GTA VI",
+      "stars": 49,
+      "language": "HTML",
       "categories": [
-        "agents"
+        "games"
       ],
-      "score": 60.4,
-      "summary": "run agent as a native buffer",
+      "score": 60.5,
+      "summary": "2-4 Player Local Co-op Mod for GTA VI",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
