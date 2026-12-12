@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "repos": [
     {
-      "full_name": "lifan-builds/poe2brain",
-      "html_url": "https://github.com/lifan-builds/poe2brain",
-      "description": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
-      "stars": 288,
-      "language": "Python",
-      "categories": [
-        "agents"
-      ],
-      "score": 63.1,
-      "summary": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 C",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "KindStylistString/jenny-mod-official-download",
-      "html_url": "https://github.com/KindStylistString/jenny-mod-official-download",
-      "description": "The official download hub for the Jenny Mod (Fapcraft). Safe, verified files for Minecraft Forge 1.18 - 1.21.11.",
-      "stars": 120,
-      "language": "Java",
-      "categories": [
-        "games"
-      ],
-      "score": 61.6,
-      "summary": "The official download hub for the Jenny Mod (Fapcraft). Safe, verified files for Minecraft Forge 1.18 - 1.21.11.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "html_url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 2381,
-      "language": "Python",
-      "categories": [
-        "tools"
-      ],
-      "score": 60.2,
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "Hazrat-Ali9/Database-Engineering-Security",
-      "html_url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
-      "description": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
-      "stars": 54,
+      "full_name": "warpdotdev/open-factory-spec",
+      "html_url": "https://github.com/warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "stars": 784,
       "language": "",
       "categories": [
-        "systems"
+        "agents",
+        "tools"
       ],
-      "score": 58.6,
-      "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 pow",
+      "score": 65.0,
+      "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "vyksav/4PlayersCoop",
-      "html_url": "https://github.com/vyksav/4PlayersCoop",
-      "description": "2-4 Player Local Co-op Mod for GTA VI",
-      "stars": 49,
-      "language": "HTML",
+      "full_name": "Modmee/modmee-character-editor",
+      "html_url": "https://github.com/Modmee/modmee-character-editor",
+      "description": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
+      "stars": 54,
+      "language": "C++",
       "categories": [
         "games"
       ],
       "score": 60.5,
-      "summary": "2-4 Player Local Co-op Mod for GTA VI",
+      "summary": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Jonnyhlkw/muse-xkit",
+      "html_url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "stars": 289,
+      "language": "Python",
+      "categories": [
+        "tools"
+      ],
+      "score": 59.0,
+      "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "LowerPyromancerLobby/react-todo-list-app",
+      "html_url": "https://github.com/LowerPyromancerLobby/react-todo-list-app",
+      "description": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Developers and learners use it to organize workflows, manage priorities, and practice component state management.",
+      "stars": 57,
+      "language": "Go",
+      "categories": [
+        "systems"
+      ],
+      "score": 58.3,
+      "summary": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Devel",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "lumtekvn/lumreels",
+      "html_url": "https://github.com/lumtekvn/lumreels",
+      "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "stars": 744,
+      "language": "JavaScript",
+      "categories": [
+        "agents"
+      ],
+      "score": 63.4,
+      "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
