@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "repos": [
     {
-      "full_name": "warpdotdev/open-factory-spec",
-      "html_url": "https://github.com/warpdotdev/open-factory-spec",
-      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 784,
-      "language": "",
-      "categories": [
-        "agents",
-        "tools"
-      ],
-      "score": 65.0,
-      "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "Modmee/modmee-character-editor",
-      "html_url": "https://github.com/Modmee/modmee-character-editor",
-      "description": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
-      "stars": 54,
-      "language": "C++",
-      "categories": [
-        "games"
-      ],
-      "score": 60.5,
-      "summary": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "Jonnyhlkw/muse-xkit",
-      "html_url": "https://github.com/Jonnyhlkw/muse-xkit",
-      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "stars": 289,
+      "full_name": "chengqing198-lang/paper-ai-detector",
+      "html_url": "https://github.com/chengqing198-lang/paper-ai-detector",
+      "description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
+      "stars": 282,
       "language": "Python",
-      "categories": [
-        "tools"
-      ],
-      "score": 59.0,
-      "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "LowerPyromancerLobby/react-todo-list-app",
-      "html_url": "https://github.com/LowerPyromancerLobby/react-todo-list-app",
-      "description": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Developers and learners use it to organize workflows, manage priorities, and practice component state management.",
-      "stars": 57,
-      "language": "Go",
-      "categories": [
-        "systems"
-      ],
-      "score": 58.3,
-      "summary": "React Todo List App is a lightweight task management web application built with React that lets users add, edit, filter, and track daily tasks with local storage persistence. Devel",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "lumtekvn/lumreels",
-      "html_url": "https://github.com/lumtekvn/lumreels",
-      "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "stars": 744,
-      "language": "JavaScript",
       "categories": [
         "agents"
       ],
-      "score": 63.4,
-      "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "score": 62.9,
+      "summary": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch I",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "html_url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 1206,
+      "language": "",
+      "categories": [
+        "tools"
+      ],
+      "score": 60.0,
+      "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "flowith-ai/OpenShanshui",
+      "html_url": "https://github.com/flowith-ai/OpenShanshui",
+      "description": "Open-source 3D shanshui (Chinese ink landscape) kit in Blender Python: 570 painted peaks from Nano Banana 3 paintings, a 10 km Cycles flight, zero AI video models. Render films and music videos, fly it in three.js, or export the world as JSON for Godot or Unity. Remix it on Flowith.",
+      "stars": 23,
+      "language": "Python",
+      "categories": [
+        "games"
+      ],
+      "score": 59.6,
+      "summary": "Open-source 3D shanshui (Chinese ink landscape) kit in Blender Python: 570 painted peaks from Nano Banana 3 paintings, a 10 km Cycles flight, zero AI video models. Render films and",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Hazrat-Ali9/API-Database-Engineering",
+      "html_url": "https://github.com/Hazrat-Ali9/API-Database-Engineering",
+      "description": "🍏 APIs 🍎 and 🍅 databases 🌽 are 🫑 fundamental 🍖 components 🥩 of 🍔 almost 🍿 every 🥞 modern 🥦 software 🥔 application 🍆 enable 🥐 communication 🧄 between 🦑 services 🦐 organize 🍯 information 🥨 enforce 🧀 business 🌶 rules 🏦 support 🏯 reliable 🚂 data 🕌 operations 🏟",
+      "stars": 57,
+      "language": "",
+      "categories": [
+        "systems"
+      ],
+      "score": 57.6,
+      "summary": "🍏 APIs 🍎 and 🍅 databases 🌽 are 🫑 fundamental 🍖 components 🥩 of 🍔 almost 🍿 every 🥞 modern 🥦 software 🥔 application 🍆 enable 🥐 communication 🧄 between 🦑 services 🦐 organize 🍯 informa",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "kaomei/explainer-video",
+      "html_url": "https://github.com/kaomei/explainer-video",
+      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
+      "stars": 322,
+      "language": "HTML",
+      "categories": [
+        "agents"
+      ],
+      "score": 62.8,
+      "summary": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Curs",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
