@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repos": [
     {
-      "full_name": "chengqing198-lang/paper-ai-detector",
-      "html_url": "https://github.com/chengqing198-lang/paper-ai-detector",
-      "description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
-      "stars": 282,
+      "full_name": "xsser/agx",
+      "html_url": "https://github.com/xsser/agx",
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "stars": 390,
       "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 62.9,
-      "summary": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch I",
+      "score": 65.8,
+      "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "anomalyco/blood",
-      "html_url": "https://github.com/anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "stars": 1206,
-      "language": "",
-      "categories": [
-        "tools"
-      ],
-      "score": 60.0,
-      "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "flowith-ai/OpenShanshui",
-      "html_url": "https://github.com/flowith-ai/OpenShanshui",
-      "description": "Open-source 3D shanshui (Chinese ink landscape) kit in Blender Python: 570 painted peaks from Nano Banana 3 paintings, a 10 km Cycles flight, zero AI video models. Render films and music videos, fly it in three.js, or export the world as JSON for Godot or Unity. Remix it on Flowith.",
-      "stars": 23,
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "stars": 315,
       "language": "Python",
       "categories": [
         "games"
       ],
-      "score": 59.6,
-      "summary": "Open-source 3D shanshui (Chinese ink landscape) kit in Blender Python: 570 painted peaks from Nano Banana 3 paintings, a 10 km Cycles flight, zero AI video models. Render films and",
+      "score": 64.0,
+      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Hazrat-Ali9/API-Database-Engineering",
-      "html_url": "https://github.com/Hazrat-Ali9/API-Database-Engineering",
-      "description": "🍏 APIs 🍎 and 🍅 databases 🌽 are 🫑 fundamental 🍖 components 🥩 of 🍔 almost 🍿 every 🥞 modern 🥦 software 🥔 application 🍆 enable 🥐 communication 🧄 between 🦑 services 🦐 organize 🍯 information 🥨 enforce 🧀 business 🌶 rules 🏦 support 🏯 reliable 🚂 data 🕌 operations 🏟",
-      "stars": 57,
-      "language": "",
+      "full_name": "mingzi206-gh/GemBridge",
+      "html_url": "https://github.com/mingzi206-gh/GemBridge",
+      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+      "stars": 598,
+      "language": "Python",
+      "categories": [
+        "tools"
+      ],
+      "score": 57.9,
+      "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "prince776/go-dst-kit",
+      "html_url": "https://github.com/prince776/go-dst-kit",
+      "description": "Deterministic Simulation Testing For Go: for testing and exploring hard to reahc states with native go code, not any runtime patching",
+      "stars": 24,
+      "language": "Go",
       "categories": [
         "systems"
       ],
-      "score": 57.6,
-      "summary": "🍏 APIs 🍎 and 🍅 databases 🌽 are 🫑 fundamental 🍖 components 🥩 of 🍔 almost 🍿 every 🥞 modern 🥦 software 🥔 application 🍆 enable 🥐 communication 🧄 between 🦑 services 🦐 organize 🍯 informa",
+      "score": 55.1,
+      "summary": "Deterministic Simulation Testing For Go: for testing and exploring hard to reahc states with native go code, not any runtime patching",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "kaomei/explainer-video",
-      "html_url": "https://github.com/kaomei/explainer-video",
-      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 322,
-      "language": "HTML",
+      "full_name": "ConnectChats/ConnectChats",
+      "html_url": "https://github.com/ConnectChats/ConnectChats",
+      "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
+      "stars": 284,
+      "language": "Go",
       "categories": [
         "agents"
       ],
-      "score": 62.8,
-      "summary": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Curs",
+      "score": 62.4,
+      "summary": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
