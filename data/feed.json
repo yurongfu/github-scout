@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "repos": [
     {
-      "full_name": "xsser/agx",
-      "html_url": "https://github.com/xsser/agx",
-      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": 390,
+      "full_name": "O2eg/prompt-and-agent-engineering",
+      "html_url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "stars": 728,
       "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 65.8,
-      "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "score": 64.8,
+      "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code re",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "cayden970207/nb3-pixel-character-craft",
-      "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-      "stars": 315,
-      "language": "Python",
+      "full_name": "ACDevkit/Kerosene",
+      "html_url": "https://github.com/ACDevkit/Kerosene",
+      "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
+      "stars": 627,
+      "language": "C++",
       "categories": [
         "games"
       ],
-      "score": 64.0,
-      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless",
+      "score": 61.0,
+      "summary": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "mingzi206-gh/GemBridge",
-      "html_url": "https://github.com/mingzi206-gh/GemBridge",
-      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-      "stars": 598,
+      "full_name": "DrHazemAli/well-architected",
+      "html_url": "https://github.com/DrHazemAli/well-architected",
+      "description": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised identity.",
+      "stars": 111,
+      "language": "Python",
+      "categories": [
+        "systems"
+      ],
+      "score": 59.1,
+      "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools,",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "AFangTeam/TriBody-Agents",
+      "html_url": "https://github.com/AFangTeam/TriBody-Agents",
+      "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
+      "stars": 265,
       "language": "Python",
       "categories": [
         "tools"
       ],
-      "score": 57.9,
-      "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in",
+      "score": 57.3,
+      "summary": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "prince776/go-dst-kit",
-      "html_url": "https://github.com/prince776/go-dst-kit",
-      "description": "Deterministic Simulation Testing For Go: for testing and exploring hard to reahc states with native go code, not any runtime patching",
-      "stars": 24,
-      "language": "Go",
-      "categories": [
-        "systems"
-      ],
-      "score": 55.1,
-      "summary": "Deterministic Simulation Testing For Go: for testing and exploring hard to reahc states with native go code, not any runtime patching",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "ConnectChats/ConnectChats",
-      "html_url": "https://github.com/ConnectChats/ConnectChats",
-      "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
-      "stars": 284,
-      "language": "Go",
+      "full_name": "doorlessai/explainer-video",
+      "html_url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "stars": 1276,
+      "language": "HTML",
       "categories": [
         "agents"
       ],
-      "score": 62.4,
-      "summary": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
+      "score": 63.8,
+      "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Cl",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
