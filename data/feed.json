@@ -3,72 +3,72 @@
   "date": "2026-12-16",
   "repos": [
     {
-      "full_name": "future-agi/omega",
-      "html_url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": 990,
-      "language": "TypeScript",
+      "full_name": "StanislavV01/pdfctx",
+      "html_url": "https://github.com/StanislavV01/pdfctx",
+      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+      "stars": 662,
+      "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 64.9,
-      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "score": 63.3,
+      "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "CircleWarden/jenny-mod-redesigned",
-      "html_url": "https://github.com/CircleWarden/jenny-mod-redesigned",
-      "description": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
-      "stars": 199,
-      "language": "",
+      "full_name": "skicarver522/VI-Emotes",
+      "html_url": "https://github.com/skicarver522/VI-Emotes",
+      "description": "",
+      "stars": 150,
+      "language": "C++",
       "categories": [
         "games"
       ],
-      "score": 62.2,
-      "summary": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
+      "score": 61.9,
+      "summary": "GitHub 上的新开源项目",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "h4ltbackend/yuzu-deployment-pipeline",
-      "html_url": "https://github.com/h4ltbackend/yuzu-deployment-pipeline",
-      "description": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions.",
-      "stars": 226,
+      "full_name": "felipemarifelipemari-sudo/xtream-codes-deployment-tool",
+      "html_url": "https://github.com/felipemarifelipemari-sudo/xtream-codes-deployment-tool",
+      "description": "Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load balancing.",
+      "stars": 224,
       "language": "HTML",
       "categories": [
         "tools"
       ],
-      "score": 57.6,
-      "summary": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions.",
+      "score": 57.3,
+      "summary": "Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load balancing.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Hazrat-Ali9/PostgreSQL-Integration",
-      "html_url": "https://github.com/Hazrat-Ali9/PostgreSQL-Integration",
-      "description": "⚽PostgreSQL ⚾ Integration 🥎 Database 🏀 Engineering 🏐 explores 🏉 how 🎮 to 🥋 connect 🏓 query 🤿 manage ⛸ secure 🎳 optimize 🎉 PostgreSQL 🎊 databases 🥊within 🥌 modern 📔 software 📕 applications 📖 integration 📗patterns 📘 Python 📙 Django 📚 FastAPI 📓 Flask 🧲 Node.js 🪣 Express.js 💊 backend 🧺 technologies ⚱",
-      "stars": 56,
-      "language": "",
+      "full_name": "GeeseLabs/goosedb",
+      "html_url": "https://github.com/GeeseLabs/goosedb",
+      "description": "Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg support",
+      "stars": 83,
+      "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 57.2,
-      "summary": "⚽PostgreSQL ⚾ Integration 🥎 Database 🏀 Engineering 🏐 explores 🏉 how 🎮 to 🥋 connect 🏓 query 🤿 manage ⛸ secure 🎳 optimize 🎉 PostgreSQL 🎊 databases 🥊within 🥌 modern 📔 software 📕 appli",
+      "score": 55.2,
+      "summary": "Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg support",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "HyunSeob/droidpod",
-      "html_url": "https://github.com/HyunSeob/droidpod",
-      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": 401,
-      "language": "Java",
+      "full_name": "gogoymh/ontology-anything",
+      "html_url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "stars": 1079,
+      "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 64.3,
-      "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "score": 63.2,
+      "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
