@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "repos": [
     {
-      "full_name": "O2eg/prompt-and-agent-engineering",
-      "html_url": "https://github.com/O2eg/prompt-and-agent-engineering",
-      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "stars": 728,
-      "language": "Python",
+      "full_name": "future-agi/omega",
+      "html_url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": 990,
+      "language": "TypeScript",
       "categories": [
         "agents"
       ],
-      "score": 64.8,
-      "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code re",
+      "score": 64.9,
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "ACDevkit/Kerosene",
-      "html_url": "https://github.com/ACDevkit/Kerosene",
-      "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
-      "stars": 627,
-      "language": "C++",
+      "full_name": "CircleWarden/jenny-mod-redesigned",
+      "html_url": "https://github.com/CircleWarden/jenny-mod-redesigned",
+      "description": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
+      "stars": 199,
+      "language": "",
       "categories": [
         "games"
       ],
-      "score": 61.0,
-      "summary": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
+      "score": 62.2,
+      "summary": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "DrHazemAli/well-architected",
-      "html_url": "https://github.com/DrHazemAli/well-architected",
-      "description": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised identity.",
-      "stars": 111,
-      "language": "Python",
-      "categories": [
-        "systems"
-      ],
-      "score": 59.1,
-      "summary": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools,",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "AFangTeam/TriBody-Agents",
-      "html_url": "https://github.com/AFangTeam/TriBody-Agents",
-      "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
-      "stars": 265,
-      "language": "Python",
+      "full_name": "h4ltbackend/yuzu-deployment-pipeline",
+      "html_url": "https://github.com/h4ltbackend/yuzu-deployment-pipeline",
+      "description": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions.",
+      "stars": 226,
+      "language": "HTML",
       "categories": [
         "tools"
       ],
-      "score": 57.3,
-      "summary": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
+      "score": 57.6,
+      "summary": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "doorlessai/explainer-video",
-      "html_url": "https://github.com/doorlessai/explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 1276,
-      "language": "HTML",
+      "full_name": "Hazrat-Ali9/PostgreSQL-Integration",
+      "html_url": "https://github.com/Hazrat-Ali9/PostgreSQL-Integration",
+      "description": "⚽PostgreSQL ⚾ Integration 🥎 Database 🏀 Engineering 🏐 explores 🏉 how 🎮 to 🥋 connect 🏓 query 🤿 manage ⛸ secure 🎳 optimize 🎉 PostgreSQL 🎊 databases 🥊within 🥌 modern 📔 software 📕 applications 📖 integration 📗patterns 📘 Python 📙 Django 📚 FastAPI 📓 Flask 🧲 Node.js 🪣 Express.js 💊 backend 🧺 technologies ⚱",
+      "stars": 56,
+      "language": "",
+      "categories": [
+        "systems"
+      ],
+      "score": 57.2,
+      "summary": "⚽PostgreSQL ⚾ Integration 🥎 Database 🏀 Engineering 🏐 explores 🏉 how 🎮 to 🥋 connect 🏓 query 🤿 manage ⛸ secure 🎳 optimize 🎉 PostgreSQL 🎊 databases 🥊within 🥌 modern 📔 software 📕 appli",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "HyunSeob/droidpod",
+      "html_url": "https://github.com/HyunSeob/droidpod",
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "stars": 401,
+      "language": "Java",
       "categories": [
         "agents"
       ],
-      "score": 63.8,
-      "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Cl",
+      "score": 64.3,
+      "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
