@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "repos": [
     {
-      "full_name": "StanislavV01/pdfctx",
-      "html_url": "https://github.com/StanislavV01/pdfctx",
-      "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-      "stars": 662,
-      "language": "Python",
+      "full_name": "nexu-io/opentv",
+      "html_url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "stars": 964,
+      "language": "TypeScript",
       "categories": [
         "agents"
       ],
-      "score": 63.3,
-      "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+      "score": 65.5,
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "skicarver522/VI-Emotes",
-      "html_url": "https://github.com/skicarver522/VI-Emotes",
-      "description": "",
-      "stars": 150,
-      "language": "C++",
+      "full_name": "woods6205/ren-py-8",
+      "html_url": "https://github.com/woods6205/ren-py-8",
+      "description": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom dialogue language.",
+      "stars": 100,
+      "language": "Rust",
       "categories": [
         "games"
       ],
-      "score": 61.9,
-      "summary": "GitHub 上的新开源项目",
+      "score": 62.6,
+      "summary": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom dialogue language.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "felipemarifelipemari-sudo/xtream-codes-deployment-tool",
-      "html_url": "https://github.com/felipemarifelipemari-sudo/xtream-codes-deployment-tool",
-      "description": "Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load balancing.",
-      "stars": 224,
-      "language": "HTML",
+      "full_name": "SakanaAI/SakanaCode",
+      "html_url": "https://github.com/SakanaAI/SakanaCode",
+      "description": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
+      "stars": 270,
+      "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 57.3,
-      "summary": "Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load balancing.",
+      "score": 57.1,
+      "summary": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "GeeseLabs/goosedb",
-      "html_url": "https://github.com/GeeseLabs/goosedb",
-      "description": "Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg support",
-      "stars": 83,
+      "full_name": "thefullctx/bare-engine",
+      "html_url": "https://github.com/thefullctx/bare-engine",
+      "description": "Lightweight LLM inference engine for NVIDIA DGX Spark / GB10: one Rust binary, native sm_121a CUDA kernels, NVFP4, lossless speculative decoding, OpenAI + Anthropic APIs.",
+      "stars": 16,
       "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 55.2,
-      "summary": "Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg support",
+      "score": 54.9,
+      "summary": "Lightweight LLM inference engine for NVIDIA DGX Spark / GB10: one Rust binary, native sm_121a CUDA kernels, NVFP4, lossless speculative decoding, OpenAI + Anthropic APIs.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "gogoymh/ontology-anything",
-      "html_url": "https://github.com/gogoymh/ontology-anything",
-      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "stars": 1079,
+      "full_name": "daugf2527/maiyulao-cad",
+      "html_url": "https://github.com/daugf2527/maiyulao-cad",
+      "description": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF, diff, GIS tiles | QQ群 450053762",
+      "stars": 397,
       "language": "Rust",
       "categories": [
         "agents"
       ],
       "score": 63.2,
-      "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "summary": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions,",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
