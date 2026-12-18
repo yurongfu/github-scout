@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "repos": [
     {
-      "full_name": "nexu-io/opentv",
-      "html_url": "https://github.com/nexu-io/opentv",
-      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "stars": 964,
-      "language": "TypeScript",
+      "full_name": "web-casa/divemakeup",
+      "html_url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "stars": 665,
+      "language": "Go",
       "categories": [
         "agents"
       ],
-      "score": 65.5,
-      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, ",
+      "score": 65.8,
+      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "woods6205/ren-py-8",
-      "html_url": "https://github.com/woods6205/ren-py-8",
-      "description": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom dialogue language.",
-      "stars": 100,
-      "language": "Rust",
+      "full_name": "cayden970207/pixel-barista",
+      "html_url": "https://github.com/cayden970207/pixel-barista",
+      "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
+      "stars": 112,
+      "language": "",
       "categories": [
         "games"
       ],
-      "score": 62.6,
-      "summary": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom dialogue language.",
+      "score": 63.3,
+      "summary": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "SakanaAI/SakanaCode",
-      "html_url": "https://github.com/SakanaAI/SakanaCode",
-      "description": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
-      "stars": 270,
-      "language": "Rust",
+      "full_name": "xuliang2024/lowb",
+      "html_url": "https://github.com/xuliang2024/lowb",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "stars": 515,
+      "language": "TypeScript",
       "categories": [
         "tools"
       ],
-      "score": 57.1,
-      "summary": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
+      "score": 59.1,
+      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscriptio",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "thefullctx/bare-engine",
-      "html_url": "https://github.com/thefullctx/bare-engine",
-      "description": "Lightweight LLM inference engine for NVIDIA DGX Spark / GB10: one Rust binary, native sm_121a CUDA kernels, NVFP4, lossless speculative decoding, OpenAI + Anthropic APIs.",
-      "stars": 16,
+      "full_name": "redixhq/redix",
+      "html_url": "https://github.com/redixhq/redix",
+      "description": "Blazing-fast, Redis-compatible in-memory data server in Rust for mission-critical systems. Shard-per-core execution, bounded-uncertainty time, fencing-token leases, and strict durability.",
+      "stars": 32,
       "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 54.9,
-      "summary": "Lightweight LLM inference engine for NVIDIA DGX Spark / GB10: one Rust binary, native sm_121a CUDA kernels, NVFP4, lossless speculative decoding, OpenAI + Anthropic APIs.",
+      "score": 57.0,
+      "summary": "Blazing-fast, Redis-compatible in-memory data server in Rust for mission-critical systems. Shard-per-core execution, bounded-uncertainty time, fencing-token leases, and strict dura",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "daugf2527/maiyulao-cad",
-      "html_url": "https://github.com/daugf2527/maiyulao-cad",
-      "description": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF, diff, GIS tiles | QQ群 450053762",
-      "stars": 397,
+      "full_name": "Blu3Plus87/godot-4-4",
+      "html_url": "https://github.com/Blu3Plus87/godot-4-4",
+      "description": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
+      "stars": 225,
       "language": "Rust",
       "categories": [
-        "agents"
+        "games"
       ],
       "score": 63.2,
-      "summary": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions,",
+      "summary": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
