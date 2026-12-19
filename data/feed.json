@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "repos": [
     {
-      "full_name": "web-casa/divemakeup",
-      "html_url": "https://github.com/web-casa/divemakeup",
-      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 665,
-      "language": "Go",
+      "full_name": "rustyardorg/rustyard",
+      "html_url": "https://github.com/rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "stars": 591,
+      "language": "Rust",
       "categories": [
-        "agents"
+        "agents",
+        "tools"
       ],
-      "score": 65.8,
-      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
+      "score": 64.9,
+      "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "cayden970207/pixel-barista",
-      "html_url": "https://github.com/cayden970207/pixel-barista",
-      "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
-      "stars": 112,
-      "language": "",
+      "full_name": "cayden970207/nb3-pixel-scene-craft",
+      "html_url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+      "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.",
+      "stars": 187,
+      "language": "Python",
       "categories": [
         "games"
       ],
-      "score": 63.3,
-      "summary": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
+      "score": 62.4,
+      "summary": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "xuliang2024/lowb",
-      "html_url": "https://github.com/xuliang2024/lowb",
-      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "stars": 515,
-      "language": "TypeScript",
+      "full_name": "crispens/fanqiecli",
+      "html_url": "https://github.com/crispens/fanqiecli",
+      "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+      "stars": 521,
+      "language": "Shell",
       "categories": [
         "tools"
       ],
-      "score": 59.1,
-      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscriptio",
+      "score": 57.9,
+      "summary": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "redixhq/redix",
-      "html_url": "https://github.com/redixhq/redix",
-      "description": "Blazing-fast, Redis-compatible in-memory data server in Rust for mission-critical systems. Shard-per-core execution, bounded-uncertainty time, fencing-token leases, and strict durability.",
-      "stars": 32,
+      "full_name": "hridaya423/kelvin",
+      "html_url": "https://github.com/hridaya423/kelvin",
+      "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+      "stars": 497,
       "language": "Rust",
       "categories": [
-        "systems"
+        "agents"
       ],
-      "score": 57.0,
-      "summary": "Blazing-fast, Redis-compatible in-memory data server in Rust for mission-critical systems. Shard-per-core execution, bounded-uncertainty time, fencing-token leases, and strict dura",
+      "score": 63.5,
+      "summary": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Blu3Plus87/godot-4-4",
-      "html_url": "https://github.com/Blu3Plus87/godot-4-4",
-      "description": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
-      "stars": 225,
-      "language": "Rust",
+      "full_name": "mirabase/mirabase",
+      "html_url": "https://github.com/mirabase/mirabase",
+      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+      "stars": 914,
+      "language": "TypeScript",
       "categories": [
-        "games"
+        "agents"
       ],
-      "score": 63.2,
-      "summary": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
+      "score": 63.3,
+      "summary": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited contex",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
