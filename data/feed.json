@@ -1,75 +1,76 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "repos": [
     {
-      "full_name": "rustyardorg/rustyard",
-      "html_url": "https://github.com/rustyardorg/rustyard",
-      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": 591,
+      "full_name": "Bndrwe/bob",
+      "html_url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "stars": 2237,
+      "language": "Python",
+      "categories": [
+        "agents"
+      ],
+      "score": 66.8,
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "HarukiExplorer/TsubuNova",
+      "html_url": "https://github.com/HarukiExplorer/TsubuNova",
+      "description": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through MCP.",
+      "stars": 181,
+      "language": "JavaScript",
+      "categories": [
+        "games"
+      ],
+      "score": 61.6,
+      "summary": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "yyexee/nasdaq",
+      "html_url": "https://github.com/yyexee/nasdaq",
+      "description": "nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels, advance/decline breadth, 1-day and 30-day change, and the top movers from a bundled daily CSV.",
+      "stars": 395,
+      "language": "Python",
+      "categories": [
+        "tools"
+      ],
+      "score": 59.2,
+      "summary": "nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels, advance/decline breadth, 1-day and 30-day change, and the top movers from a",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "stencil-hq/tern",
+      "html_url": "https://github.com/stencil-hq/tern",
+      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "stars": 1313,
       "language": "Rust",
       "categories": [
         "agents",
         "tools"
       ],
-      "score": 64.9,
-      "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "score": 63.2,
+      "summary": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "cayden970207/nb3-pixel-scene-craft",
-      "html_url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
-      "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.",
-      "stars": 187,
-      "language": "Python",
+      "full_name": "chen9965/shift",
+      "html_url": "https://github.com/chen9965/shift",
+      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "stars": 1384,
+      "language": "JavaScript",
       "categories": [
-        "games"
-      ],
-      "score": 62.4,
-      "summary": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams ",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "crispens/fanqiecli",
-      "html_url": "https://github.com/crispens/fanqiecli",
-      "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-      "stars": 521,
-      "language": "Shell",
-      "categories": [
+        "agents",
         "tools"
       ],
-      "score": 57.9,
-      "summary": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "hridaya423/kelvin",
-      "html_url": "https://github.com/hridaya423/kelvin",
-      "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-      "stars": 497,
-      "language": "Rust",
-      "categories": [
-        "agents"
-      ],
-      "score": 63.5,
-      "summary": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "mirabase/mirabase",
-      "html_url": "https://github.com/mirabase/mirabase",
-      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-      "stars": 914,
-      "language": "TypeScript",
-      "categories": [
-        "agents"
-      ],
-      "score": 63.3,
-      "summary": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited contex",
+      "score": 63.2,
+      "summary": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
