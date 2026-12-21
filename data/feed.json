@@ -1,76 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "repos": [
     {
-      "full_name": "Bndrwe/bob",
-      "html_url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "stars": 2237,
-      "language": "Python",
+      "full_name": "Sudhendra/pretrain-index",
+      "html_url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "stars": 1622,
+      "language": "TypeScript",
       "categories": [
         "agents"
       ],
-      "score": 66.8,
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "score": 66.4,
+      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "HarukiExplorer/TsubuNova",
-      "html_url": "https://github.com/HarukiExplorer/TsubuNova",
-      "description": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through MCP.",
-      "stars": 181,
-      "language": "JavaScript",
+      "full_name": "Whaaaazzuupppp/aion-2-lenoron-radar-hack",
+      "html_url": "https://github.com/Whaaaazzuupppp/aion-2-lenoron-radar-hack",
+      "description": "Plot nearby players, monsters, nodes, and Hidden Cubes with distance and elevation overlays.",
+      "stars": 133,
+      "language": "HTML",
       "categories": [
         "games"
       ],
-      "score": 61.6,
-      "summary": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through",
+      "score": 61.1,
+      "summary": "Plot nearby players, monsters, nodes, and Hidden Cubes with distance and elevation overlays.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "yyexee/nasdaq",
-      "html_url": "https://github.com/yyexee/nasdaq",
-      "description": "nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels, advance/decline breadth, 1-day and 30-day change, and the top movers from a bundled daily CSV.",
-      "stars": 395,
+      "full_name": "binkljinokef/tesla-stock",
+      "html_url": "https://github.com/binkljinokef/tesla-stock",
+      "description": "tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annualised volatility and max drawdown from bundled daily OHLCV data. Works with --csv on any ticker.",
+      "stars": 394,
       "language": "Python",
       "categories": [
         "tools"
       ],
-      "score": 59.2,
-      "summary": "nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels, advance/decline breadth, 1-day and 30-day change, and the top movers from a",
+      "score": 58.5,
+      "summary": "tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annualised volatility and max drawdown from bundled daily OHLCV data. Works with --csv o",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "stencil-hq/tern",
-      "html_url": "https://github.com/stencil-hq/tern",
-      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-      "stars": 1313,
-      "language": "Rust",
+      "full_name": "sampsn/oser",
+      "html_url": "https://github.com/sampsn/oser",
+      "description": "Open Systems Engineering Roadmap · A community-edited curriculum for C, C++, operating systems, networking and distributed systems.",
+      "stars": 33,
+      "language": "JavaScript",
       "categories": [
-        "agents",
-        "tools"
+        "systems"
       ],
-      "score": 63.2,
-      "summary": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "score": 57.4,
+      "summary": "Open Systems Engineering Roadmap · A community-edited curriculum for C, C++, operating systems, networking and distributed systems.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "chen9965/shift",
-      "html_url": "https://github.com/chen9965/shift",
-      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
-      "stars": 1384,
+      "full_name": "DeadInternetStudios/unslop-godot",
+      "html_url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "stars": 1349,
       "language": "JavaScript",
       "categories": [
         "agents",
-        "tools"
+        "games"
       ],
-      "score": 63.2,
-      "summary": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "score": 62.8,
+      "summary": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
