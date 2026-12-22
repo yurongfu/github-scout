@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "repos": [
     {
-      "full_name": "Sudhendra/pretrain-index",
-      "html_url": "https://github.com/Sudhendra/pretrain-index",
-      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1622,
-      "language": "TypeScript",
+      "full_name": "Limbo0x01/osm",
+      "html_url": "https://github.com/Limbo0x01/osm",
+      "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+      "stars": 80,
+      "language": "Go",
       "categories": [
         "agents"
       ],
-      "score": 66.4,
-      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "score": 63.2,
+      "summary": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependenc",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Whaaaazzuupppp/aion-2-lenoron-radar-hack",
-      "html_url": "https://github.com/Whaaaazzuupppp/aion-2-lenoron-radar-hack",
-      "description": "Plot nearby players, monsters, nodes, and Hidden Cubes with distance and elevation overlays.",
-      "stars": 133,
-      "language": "HTML",
+      "full_name": "dev-district/awesome-roblox-skills",
+      "html_url": "https://github.com/dev-district/awesome-roblox-skills",
+      "description": "A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.",
+      "stars": 67,
+      "language": "",
       "categories": [
         "games"
       ],
-      "score": 61.1,
-      "summary": "Plot nearby players, monsters, nodes, and Hidden Cubes with distance and elevation overlays.",
+      "score": 60.5,
+      "summary": "A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "binkljinokef/tesla-stock",
-      "html_url": "https://github.com/binkljinokef/tesla-stock",
-      "description": "tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annualised volatility and max drawdown from bundled daily OHLCV data. Works with --csv on any ticker.",
-      "stars": 394,
-      "language": "Python",
+      "full_name": "qybaihe/skyphone",
+      "html_url": "https://github.com/qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "stars": 766,
+      "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 58.5,
-      "summary": "tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annualised volatility and max drawdown from bundled daily OHLCV data. Works with --csv o",
+      "score": 59.0,
+      "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "sampsn/oser",
-      "html_url": "https://github.com/sampsn/oser",
-      "description": "Open Systems Engineering Roadmap · A community-edited curriculum for C, C++, operating systems, networking and distributed systems.",
-      "stars": 33,
-      "language": "JavaScript",
+      "full_name": "dslthu/kvsim",
+      "html_url": "https://github.com/dslthu/kvsim",
+      "description": "C++20 Roofline-Guided KV-Cache, RadixTree & EAGLE-3 Simulator for Multi-Turn Agent & RL Workloads",
+      "stars": 26,
+      "language": "C++",
       "categories": [
         "systems"
       ],
       "score": 57.4,
-      "summary": "Open Systems Engineering Roadmap · A community-edited curriculum for C, C++, operating systems, networking and distributed systems.",
+      "summary": "C++20 Roofline-Guided KV-Cache, RadixTree & EAGLE-3 Simulator for Multi-Turn Agent & RL Workloads",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "DeadInternetStudios/unslop-godot",
-      "html_url": "https://github.com/DeadInternetStudios/unslop-godot",
-      "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
-      "stars": 1349,
+      "full_name": "FangKuaiAAA/DSDiveX",
+      "html_url": "https://github.com/FangKuaiAAA/DSDiveX",
+      "description": "GUI 电脑操作Agent：用持续的快速无思考 LLM 轮次 + 截图代替流式视频输入，让模型像人一样看着屏幕操作 macOS。",
+      "stars": 39,
       "language": "JavaScript",
       "categories": [
-        "agents",
-        "games"
+        "agents"
       ],
-      "score": 62.8,
-      "summary": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "score": 63.0,
+      "summary": "GUI 电脑操作Agent：用持续的快速无思考 LLM 轮次 + 截图代替流式视频输入，让模型像人一样看着屏幕操作 macOS。",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
