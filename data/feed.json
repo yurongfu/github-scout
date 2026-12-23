@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "repos": [
     {
-      "full_name": "Limbo0x01/osm",
-      "html_url": "https://github.com/Limbo0x01/osm",
-      "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
-      "stars": 80,
-      "language": "Go",
-      "categories": [
-        "agents"
-      ],
-      "score": 63.2,
-      "summary": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependenc",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "dev-district/awesome-roblox-skills",
-      "html_url": "https://github.com/dev-district/awesome-roblox-skills",
-      "description": "A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.",
-      "stars": 67,
+      "full_name": "yuankui/wordrush",
+      "html_url": "https://github.com/yuankui/wordrush",
+      "description": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
+      "stars": 155,
       "language": "",
       "categories": [
         "games"
       ],
-      "score": 60.5,
-      "summary": "A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.",
+      "score": 62.5,
+      "summary": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "qybaihe/skyphone",
-      "html_url": "https://github.com/qybaihe/skyphone",
-      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "stars": 766,
-      "language": "Rust",
+      "full_name": "clipy-recorder/codex-screen-recorder",
+      "html_url": "https://github.com/clipy-recorder/codex-screen-recorder",
+      "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+      "stars": 750,
+      "language": "PowerShell",
+      "categories": [
+        "agents",
+        "tools"
+      ],
+      "score": 61.8,
+      "summary": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "khang99kl/orca",
+      "html_url": "https://github.com/khang99kl/orca",
+      "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+      "stars": 512,
+      "language": "Python",
       "categories": [
         "tools"
       ],
-      "score": 59.0,
-      "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
+      "score": 58.4,
+      "summary": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "dslthu/kvsim",
-      "html_url": "https://github.com/dslthu/kvsim",
-      "description": "C++20 Roofline-Guided KV-Cache, RadixTree & EAGLE-3 Simulator for Multi-Turn Agent & RL Workloads",
-      "stars": 26,
-      "language": "C++",
+      "full_name": "ProjectDMX/BigRabbit",
+      "html_url": "https://github.com/ProjectDMX/BigRabbit",
+      "description": "Open-source inference engine for running multiple AI agents in parallel on a single consumer GPU, with built-in white-box safety monitoring.",
+      "stars": 33,
+      "language": "Python",
       "categories": [
         "systems"
       ],
-      "score": 57.4,
-      "summary": "C++20 Roofline-Guided KV-Cache, RadixTree & EAGLE-3 Simulator for Multi-Turn Agent & RL Workloads",
+      "score": 57.2,
+      "summary": "Open-source inference engine for running multiple AI agents in parallel on a single consumer GPU, with built-in white-box safety monitoring.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "FangKuaiAAA/DSDiveX",
-      "html_url": "https://github.com/FangKuaiAAA/DSDiveX",
-      "description": "GUI 电脑操作Agent：用持续的快速无思考 LLM 轮次 + 截图代替流式视频输入，让模型像人一样看着屏幕操作 macOS。",
-      "stars": 39,
-      "language": "JavaScript",
+      "full_name": "phy17/RoboSky",
+      "html_url": "https://github.com/phy17/RoboSky",
+      "description": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
+      "stars": 78,
+      "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 63.0,
-      "summary": "GUI 电脑操作Agent：用持续的快速无思考 LLM 轮次 + 截图代替流式视频输入，让模型像人一样看着屏幕操作 macOS。",
+      "score": 61.7,
+      "summary": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
