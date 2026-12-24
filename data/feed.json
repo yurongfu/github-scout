@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "repos": [
     {
-      "full_name": "yuankui/wordrush",
-      "html_url": "https://github.com/yuankui/wordrush",
-      "description": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
-      "stars": 155,
-      "language": "",
+      "full_name": "nytsjared/resonance-toolkit",
+      "html_url": "https://github.com/nytsjared/resonance-toolkit",
+      "description": "Free Blender 5.3 add-on for Wuthering Waves: imports characters from your own game copy, with game-like EEVEE shaders, rigs, animations and effects. Fan project, not affiliated with Kuro Games.",
+      "stars": 101,
+      "language": "Python",
       "categories": [
         "games"
       ],
-      "score": 62.5,
-      "summary": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
+      "score": 62.0,
+      "summary": "Free Blender 5.3 add-on for Wuthering Waves: imports characters from your own game copy, with game-like EEVEE shaders, rigs, animations and effects. Fan project, not affiliated wit",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "clipy-recorder/codex-screen-recorder",
-      "html_url": "https://github.com/clipy-recorder/codex-screen-recorder",
-      "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
-      "stars": 750,
-      "language": "PowerShell",
+      "full_name": "DefensiveSniper/Waisland",
+      "html_url": "https://github.com/DefensiveSniper/Waisland",
+      "description": "Spotlight-style AI agent in your Mac's notch. Computer use: drives any app in the background via the accessibility tree, waking hidden AX trees in Electron, Chromium and Flutter apps, without moving your cursor. Browser use: a self-built CEF Chromium driven over in-process CDP. Memory, wiki and SkySight help it understand you.",
+      "stars": 26,
+      "language": "Rust",
       "categories": [
-        "agents",
-        "tools"
+        "agents"
       ],
-      "score": 61.8,
-      "summary": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+      "score": 60.0,
+      "summary": "Spotlight-style AI agent in your Mac's notch. Computer use: drives any app in the background via the accessibility tree, waking hidden AX trees in Electron, Chromium and Flutter ap",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "khang99kl/orca",
-      "html_url": "https://github.com/khang99kl/orca",
-      "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-      "stars": 512,
+      "full_name": "khang99kl/ai-pentest",
+      "html_url": "https://github.com/khang99kl/ai-pentest",
+      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "stars": 1171,
       "language": "Python",
       "categories": [
         "tools"
       ],
-      "score": 58.4,
-      "summary": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+      "score": 59.5,
+      "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "ProjectDMX/BigRabbit",
-      "html_url": "https://github.com/ProjectDMX/BigRabbit",
-      "description": "Open-source inference engine for running multiple AI agents in parallel on a single consumer GPU, with built-in white-box safety monitoring.",
-      "stars": 33,
+      "full_name": "0xkernveil/BloodDB",
+      "html_url": "https://github.com/0xkernveil/BloodDB",
+      "description": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
+      "stars": 71,
       "language": "Python",
       "categories": [
         "systems"
       ],
-      "score": 57.2,
-      "summary": "Open-source inference engine for running multiple AI agents in parallel on a single consumer GPU, with built-in white-box safety monitoring.",
+      "score": 59.2,
+      "summary": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "phy17/RoboSky",
-      "html_url": "https://github.com/phy17/RoboSky",
-      "description": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
-      "stars": 78,
-      "language": "Python",
+      "full_name": "iamsamir0172-create/jenny-mod-official-hub",
+      "html_url": "https://github.com/iamsamir0172-create/jenny-mod-official-hub",
+      "description": "The official hub for the Jenny Mod (Fapcraft). Clean files, all characters, and Forge 1.18 - 1.21.11 support.",
+      "stars": 116,
+      "language": "Java",
       "categories": [
-        "agents"
+        "games"
       ],
-      "score": 61.7,
-      "summary": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
+      "score": 60.5,
+      "summary": "The official hub for the Jenny Mod (Fapcraft). Clean files, all characters, and Forge 1.18 - 1.21.11 support.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
