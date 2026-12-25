@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "repos": [
     {
-      "full_name": "nytsjared/resonance-toolkit",
-      "html_url": "https://github.com/nytsjared/resonance-toolkit",
-      "description": "Free Blender 5.3 add-on for Wuthering Waves: imports characters from your own game copy, with game-like EEVEE shaders, rigs, animations and effects. Fan project, not affiliated with Kuro Games.",
-      "stars": 101,
-      "language": "Python",
-      "categories": [
-        "games"
-      ],
-      "score": 62.0,
-      "summary": "Free Blender 5.3 add-on for Wuthering Waves: imports characters from your own game copy, with game-like EEVEE shaders, rigs, animations and effects. Fan project, not affiliated wit",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "DefensiveSniper/Waisland",
-      "html_url": "https://github.com/DefensiveSniper/Waisland",
-      "description": "Spotlight-style AI agent in your Mac's notch. Computer use: drives any app in the background via the accessibility tree, waking hidden AX trees in Electron, Chromium and Flutter apps, without moving your cursor. Browser use: a self-built CEF Chromium driven over in-process CDP. Memory, wiki and SkySight help it understand you.",
-      "stars": 26,
+      "full_name": "TargetZero1/paperbat",
+      "html_url": "https://github.com/TargetZero1/paperbat",
+      "description": "Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.",
+      "stars": 558,
       "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 60.0,
-      "summary": "Spotlight-style AI agent in your Mac's notch. Computer use: drives any app in the background via the accessibility tree, waking hidden AX trees in Electron, Chromium and Flutter ap",
+      "score": 63.0,
+      "summary": "Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "khang99kl/ai-pentest",
-      "html_url": "https://github.com/khang99kl/ai-pentest",
-      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-      "stars": 1171,
-      "language": "Python",
-      "categories": [
-        "tools"
-      ],
-      "score": 59.5,
-      "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "0xkernveil/BloodDB",
-      "html_url": "https://github.com/0xkernveil/BloodDB",
-      "description": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
-      "stars": 71,
-      "language": "Python",
-      "categories": [
-        "systems"
-      ],
-      "score": 59.2,
-      "summary": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "iamsamir0172-create/jenny-mod-official-hub",
-      "html_url": "https://github.com/iamsamir0172-create/jenny-mod-official-hub",
-      "description": "The official hub for the Jenny Mod (Fapcraft). Clean files, all characters, and Forge 1.18 - 1.21.11 support.",
-      "stars": 116,
-      "language": "Java",
+      "full_name": "fxceless/VISF",
+      "html_url": "https://github.com/fxceless/VISF",
+      "description": "VISF - WIP native paired-animation & intimacy framework for an Xbox title on VODKA & LARP",
+      "stars": 332,
+      "language": "Rust",
       "categories": [
         "games"
       ],
-      "score": 60.5,
-      "summary": "The official hub for the Jenny Mod (Fapcraft). Clean files, all characters, and Forge 1.18 - 1.21.11 support.",
+      "score": 60.2,
+      "summary": "VISF - WIP native paired-animation & intimacy framework for an Xbox title on VODKA & LARP",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "future-agi/trajectdb",
+      "html_url": "https://github.com/future-agi/trajectdb",
+      "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+      "stars": 173,
+      "language": "Rust",
+      "categories": [
+        "systems"
+      ],
+      "score": 58.7,
+      "summary": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "diasartem381/pipedream-mcp",
+      "html_url": "https://github.com/diasartem381/pipedream-mcp",
+      "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
+      "stars": 263,
+      "language": "Rust",
+      "categories": [
+        "tools"
+      ],
+      "score": 58.3,
+      "summary": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "EschatiaLabs/localdive",
+      "html_url": "https://github.com/EschatiaLabs/localdive",
+      "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.",
+      "stars": 668,
+      "language": "Python",
+      "categories": [
+        "agents"
+      ],
+      "score": 62.8,
+      "summary": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
