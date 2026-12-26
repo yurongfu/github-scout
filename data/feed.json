@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "repos": [
     {
-      "full_name": "TargetZero1/paperbat",
-      "html_url": "https://github.com/TargetZero1/paperbat",
-      "description": "Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.",
-      "stars": 558,
-      "language": "Rust",
-      "categories": [
-        "agents"
-      ],
-      "score": 63.0,
-      "summary": "Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "fxceless/VISF",
-      "html_url": "https://github.com/fxceless/VISF",
-      "description": "VISF - WIP native paired-animation & intimacy framework for an Xbox title on VODKA & LARP",
-      "stars": 332,
-      "language": "Rust",
-      "categories": [
-        "games"
-      ],
-      "score": 60.2,
-      "summary": "VISF - WIP native paired-animation & intimacy framework for an Xbox title on VODKA & LARP",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "future-agi/trajectdb",
-      "html_url": "https://github.com/future-agi/trajectdb",
-      "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
-      "stars": 173,
-      "language": "Rust",
-      "categories": [
-        "systems"
-      ],
-      "score": 58.7,
-      "summary": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "diasartem381/pipedream-mcp",
-      "html_url": "https://github.com/diasartem381/pipedream-mcp",
-      "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
-      "stars": 263,
-      "language": "Rust",
-      "categories": [
-        "tools"
-      ],
-      "score": 58.3,
-      "summary": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "EschatiaLabs/localdive",
-      "html_url": "https://github.com/EschatiaLabs/localdive",
-      "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.",
-      "stars": 668,
+      "full_name": "KrisWuli006/k-graph-saas",
+      "html_url": "https://github.com/KrisWuli006/k-graph-saas",
+      "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+      "stars": 946,
       "language": "Python",
       "categories": [
         "agents"
       ],
       "score": 62.8,
-      "summary": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models ",
+      "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and docum",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "html_url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 1730,
+      "language": "JavaScript",
+      "categories": [
+        "tools"
+      ],
+      "score": 60.8,
+      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "PandhuWibowo/asia-3d-assets",
+      "html_url": "https://github.com/PandhuWibowo/asia-3d-assets",
+      "description": "Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender.",
+      "stars": 37,
+      "language": "Python",
+      "categories": [
+        "games"
+      ],
+      "score": 60.8,
+      "summary": "Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "ensignsheikhhunt/sqlite-migration-workbench",
+      "html_url": "https://github.com/ensignsheikhhunt/sqlite-migration-workbench",
+      "description": "SQLite schema migrations and rollbacks for developers working on small applications.",
+      "stars": 75,
+      "language": "",
+      "categories": [
+        "systems"
+      ],
+      "score": 56.6,
+      "summary": "SQLite schema migrations and rollbacks for developers working on small applications.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Toklove/SelfEvolvingTrader",
+      "html_url": "https://github.com/Toklove/SelfEvolvingTrader",
+      "description": "Self-evolving AI Price Action trading terminal with LLM experience-card memory, pluggable strategy packs, MCP server, multi-exchange adapters & offline demo.",
+      "stars": 12,
+      "language": "Python",
+      "categories": [
+        "agents"
+      ],
+      "score": 61.2,
+      "summary": "Self-evolving AI Price Action trading terminal with LLM experience-card memory, pluggable strategy packs, MCP server, multi-exchange adapters & offline demo.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
