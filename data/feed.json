@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "repos": [
     {
-      "full_name": "superdesk-one/superdesk",
-      "html_url": "https://github.com/superdesk-one/superdesk",
-      "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
-      "stars": 1866,
-      "language": "",
+      "full_name": "pingdotgg/t3os",
+      "html_url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "stars": 1764,
+      "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 65.6,
-      "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+      "score": 64.9,
+      "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "cayden970207/nb3-pixel-craft",
-      "html_url": "https://github.com/cayden970207/nb3-pixel-craft",
-      "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-      "stars": 1922,
-      "language": "Python",
+      "full_name": "ampstaffbarrow83/panda3d-game-engine",
+      "html_url": "https://github.com/ampstaffbarrow83/panda3d-game-engine",
+      "description": "Panda3D is an open-source 3D game engine and rendering framework written in C++ with native Python bindings for rapid prototyping and cross-platform deployment. Developers and researchers use it to build 3D games, simulations, and visualizations with built-in support for physics, shaders, audio, and asset pipelines.",
+      "stars": 81,
+      "language": "Rust",
       "categories": [
         "games"
       ],
-      "score": 62.8,
-      "summary": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Star",
+      "score": 63.0,
+      "summary": "Panda3D is an open-source 3D game engine and rendering framework written in C++ with native Python bindings for rapid prototyping and cross-platform deployment. Developers and rese",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "oldfast1998/superagi",
-      "html_url": "https://github.com/oldfast1998/superagi",
-      "description": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
-      "stars": 434,
+      "full_name": "Vargascharles87/jetbrains-fleet-1-30",
+      "html_url": "https://github.com/Vargascharles87/jetbrains-fleet-1-30",
+      "description": "For developers switching editors, JetBrains Fleet 1.30 is the lightweight IDE that opens projects instantly and adds language tooling as needed.",
+      "stars": 672,
       "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 58.9,
-      "summary": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
+      "score": 57.3,
+      "summary": "For developers switching editors, JetBrains Fleet 1.30 is the lightweight IDE that opens projects instantly and adds language tooling as needed.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Yufan-Du/SymbioSys-LLM-Serving",
-      "html_url": "https://github.com/Yufan-Du/SymbioSys-LLM-Serving",
-      "description": "SymbioSys: co-adapting agentic workflows and LLM serving capacity. Reasoning-guided LLM serving that adapts workflow structure, effort, and model selection to each task and the live serving state.",
-      "stars": 21,
+      "full_name": "Daniel-KK-world/RelayForge",
+      "html_url": "https://github.com/Daniel-KK-world/RelayForge",
+      "description": "An asynchronous webhook delivery platform built with FastAPI, PostgreSQL, and Redis. Exploring reliable event delivery, retries, worker orchestration, idempotency, and system design — built in public.",
+      "stars": 35,
       "language": "Python",
       "categories": [
         "systems"
       ],
-      "score": 56.7,
-      "summary": "SymbioSys: co-adapting agentic workflows and LLM serving capacity. Reasoning-guided LLM serving that adapts workflow structure, effort, and model selection to each task and the liv",
+      "score": 55.8,
+      "summary": "An asynchronous webhook delivery platform built with FastAPI, PostgreSQL, and Redis. Exploring reliable event delivery, retries, worker orchestration, idempotency, and system desig",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "ehu66666y/gamecue-ai",
-      "html_url": "https://github.com/ehu66666y/gamecue-ai",
-      "description": "Fast on-device AI for games and embodied AI research. Partial observations, local models and optional review for Godot, Unity and C#. • 面向游戏与具身智能研究的端侧推理、有限感知与可选模型复核",
-      "stars": 115,
-      "language": "C#",
+      "full_name": "sherwinvishesh/bungee",
+      "html_url": "https://github.com/sherwinvishesh/bungee",
+      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "stars": 694,
+      "language": "TypeScript",
       "categories": [
-        "games"
+        "agents",
+        "tools"
       ],
-      "score": 59.7,
-      "summary": "Fast on-device AI for games and embodied AI research. Partial observations, local models and optional review for Godot, Unity and C#. • 面向游戏与具身智能研究的端侧推理、有限感知与可选模型复核",
+      "score": 64.5,
+      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
