@@ -1,75 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "repos": [
     {
-      "full_name": "pingdotgg/t3os",
-      "html_url": "https://github.com/pingdotgg/t3os",
-      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "stars": 1764,
+      "full_name": "andrew-babo/gflow4ai",
+      "html_url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "stars": 2063,
+      "language": "TypeScript",
+      "categories": [
+        "agents"
+      ],
+      "score": 67.4,
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "opengamehq/game-character-database",
+      "html_url": "https://github.com/opengamehq/game-character-database",
+      "description": "Free game character database: 2,375 original 3D characters, rigged and animated, as GLB and FBX for Unity, Unreal, Godot, Blender and three.js. MCP server, CLI and API.",
+      "stars": 128,
+      "language": "",
+      "categories": [
+        "games"
+      ],
+      "score": 62.0,
+      "summary": "Free game character database: 2,375 original 3D characters, rigged and animated, as GLB and FBX for Unity, Unreal, Godot, Blender and three.js. MCP server, CLI and API.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Leafplus/mysql-workbench-se-9",
+      "html_url": "https://github.com/Leafplus/mysql-workbench-se-9",
+      "description": "MySQL Workbench SE 9 is a database design and SQL development tool for Windows. Includes visual schema modeling, SQL query editor and server administration.",
+      "stars": 80,
+      "language": "Rust",
+      "categories": [
+        "systems"
+      ],
+      "score": 59.0,
+      "summary": "MySQL Workbench SE 9 is a database design and SQL development tool for Windows. Includes visual schema modeling, SQL query editor and server administration.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "Mars-CRM-Agent/OpenSkydive",
+      "html_url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+      "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+      "stars": 397,
+      "language": "JavaScript",
+      "categories": [
+        "tools"
+      ],
+      "score": 56.9,
+      "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+      "why": "近期出现，符合你关注的技术方向。",
+      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
+    },
+    {
+      "full_name": "thom-heinrich/piratecontextprotocol",
+      "html_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+      "stars": 1934,
       "language": "Python",
       "categories": [
         "agents"
       ],
-      "score": 64.9,
-      "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "ampstaffbarrow83/panda3d-game-engine",
-      "html_url": "https://github.com/ampstaffbarrow83/panda3d-game-engine",
-      "description": "Panda3D is an open-source 3D game engine and rendering framework written in C++ with native Python bindings for rapid prototyping and cross-platform deployment. Developers and researchers use it to build 3D games, simulations, and visualizations with built-in support for physics, shaders, audio, and asset pipelines.",
-      "stars": 81,
-      "language": "Rust",
-      "categories": [
-        "games"
-      ],
-      "score": 63.0,
-      "summary": "Panda3D is an open-source 3D game engine and rendering framework written in C++ with native Python bindings for rapid prototyping and cross-platform deployment. Developers and rese",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "Vargascharles87/jetbrains-fleet-1-30",
-      "html_url": "https://github.com/Vargascharles87/jetbrains-fleet-1-30",
-      "description": "For developers switching editors, JetBrains Fleet 1.30 is the lightweight IDE that opens projects instantly and adds language tooling as needed.",
-      "stars": 672,
-      "language": "Rust",
-      "categories": [
-        "tools"
-      ],
-      "score": 57.3,
-      "summary": "For developers switching editors, JetBrains Fleet 1.30 is the lightweight IDE that opens projects instantly and adds language tooling as needed.",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "Daniel-KK-world/RelayForge",
-      "html_url": "https://github.com/Daniel-KK-world/RelayForge",
-      "description": "An asynchronous webhook delivery platform built with FastAPI, PostgreSQL, and Redis. Exploring reliable event delivery, retries, worker orchestration, idempotency, and system design — built in public.",
-      "stars": 35,
-      "language": "Python",
-      "categories": [
-        "systems"
-      ],
-      "score": 55.8,
-      "summary": "An asynchronous webhook delivery platform built with FastAPI, PostgreSQL, and Redis. Exploring reliable event delivery, retries, worker orchestration, idempotency, and system desig",
-      "why": "近期出现，符合你关注的技术方向。",
-      "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
-    },
-    {
-      "full_name": "sherwinvishesh/bungee",
-      "html_url": "https://github.com/sherwinvishesh/bungee",
-      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "stars": 694,
-      "language": "TypeScript",
-      "categories": [
-        "agents",
-        "tools"
-      ],
-      "score": 64.5,
-      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "score": 64.6,
+      "summary": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect ",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
