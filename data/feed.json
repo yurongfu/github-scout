@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "repos": [
     {
-      "full_name": "andrew-babo/gflow4ai",
-      "html_url": "https://github.com/andrew-babo/gflow4ai",
-      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "stars": 2063,
-      "language": "TypeScript",
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "stars": 1743,
+      "language": "Python",
       "categories": [
-        "agents"
+        "agents",
+        "games"
       ],
-      "score": 67.4,
-      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "score": 68.0,
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "opengamehq/game-character-database",
-      "html_url": "https://github.com/opengamehq/game-character-database",
-      "description": "Free game character database: 2,375 original 3D characters, rigged and animated, as GLB and FBX for Unity, Unreal, Godot, Blender and three.js. MCP server, CLI and API.",
-      "stars": 128,
-      "language": "",
+      "full_name": "ShortServer1985/godot-engine-mono-3-5",
+      "html_url": "https://github.com/ShortServer1985/godot-engine-mono-3-5",
+      "description": "Godot Engine Mono 3 5 is a C# scripting build of the open source Godot game engine. Includes C# 7 support, Mono embedding and .NET assembly export for Windows.",
+      "stars": 145,
+      "language": "Rust",
       "categories": [
         "games"
       ],
-      "score": 62.0,
-      "summary": "Free game character database: 2,375 original 3D characters, rigged and animated, as GLB and FBX for Unity, Unreal, Godot, Blender and three.js. MCP server, CLI and API.",
+      "score": 61.8,
+      "summary": "Godot Engine Mono 3 5 is a C# scripting build of the open source Godot game engine. Includes C# 7 support, Mono embedding and .NET assembly export for Windows.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Leafplus/mysql-workbench-se-9",
-      "html_url": "https://github.com/Leafplus/mysql-workbench-se-9",
-      "description": "MySQL Workbench SE 9 is a database design and SQL development tool for Windows. Includes visual schema modeling, SQL query editor and server administration.",
-      "stars": 80,
+      "full_name": "Dogan-girish8/navicat-for-postgresql-17-full",
+      "html_url": "https://github.com/Dogan-girish8/navicat-for-postgresql-17-full",
+      "description": "Navicat For PostgreSQL 17 Full; database administration and SQL client for Windows desktop; query builder, schema comparison, data transfer and backup scheduling, visual ER diagrams. DBAs and backend developers.",
+      "stars": 137,
       "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 59.0,
-      "summary": "MySQL Workbench SE 9 is a database design and SQL development tool for Windows. Includes visual schema modeling, SQL query editor and server administration.",
+      "score": 59.4,
+      "summary": "Navicat For PostgreSQL 17 Full; database administration and SQL client for Windows desktop; query builder, schema comparison, data transfer and backup scheduling, visual ER diagram",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Mars-CRM-Agent/OpenSkydive",
-      "html_url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
-      "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
-      "stars": 397,
-      "language": "JavaScript",
+      "full_name": "Redbuildstone21/razorsql-10",
+      "html_url": "https://github.com/Redbuildstone21/razorsql-10",
+      "description": "RazorSQL is a database query and administration tool that lets developers browse, edit, and run SQL across dozens of database engines from one interface.",
+      "stars": 771,
+      "language": "Rust",
       "categories": [
         "tools"
       ],
-      "score": 56.9,
-      "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+      "score": 57.8,
+      "summary": "RazorSQL is a database query and administration tool that lets developers browse, edit, and run SQL across dozens of database engines from one interface.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "thom-heinrich/piratecontextprotocol",
-      "html_url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
-      "stars": 1934,
-      "language": "Python",
+      "full_name": "realMatthewhsu/folkbench-mcp",
+      "html_url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "stars": 966,
+      "language": "TypeScript",
       "categories": [
         "agents"
       ],
-      "score": 64.6,
-      "summary": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect ",
+      "score": 64.1,
+      "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
