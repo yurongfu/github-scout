@@ -1,74 +1,74 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "repos": [
     {
-      "full_name": "nassim-arifette/mobile-runner",
-      "html_url": "https://github.com/nassim-arifette/mobile-runner",
-      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-      "stars": 1336,
-      "language": "Rust",
+      "full_name": "colombo-77/Trapman",
+      "html_url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "stars": 2202,
+      "language": "JavaScript",
       "categories": [
         "agents"
       ],
-      "score": 63.5,
-      "summary": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "score": 66.0,
+      "summary": "Endless honeypot maze for AI attack agents",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "aigameshq/awesome-astra-games",
-      "html_url": "https://github.com/aigameshq/awesome-astra-games",
-      "description": "Curated directory of 373 AI browser games, 3D WebGL demos & vibe-coded projects from the Astra community, including games made with OpenAI GPT-6.3 Astra and GPT-6 Astra.",
-      "stars": 90,
+      "full_name": "hyp3rclaw/crayon-humans",
+      "html_url": "https://github.com/hyp3rclaw/crayon-humans",
+      "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+      "stars": 154,
       "language": "JavaScript",
       "categories": [
         "games"
       ],
-      "score": 59.9,
-      "summary": "Curated directory of 373 AI browser games, 3D WebGL demos & vibe-coded projects from the Astra community, including games made with OpenAI GPT-6.3 Astra and GPT-6 Astra.",
+      "score": 62.5,
+      "summary": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USD",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "sunilding1999/sql-compare-15-pro",
-      "html_url": "https://github.com/sunilding1999/sql-compare-15-pro",
-      "description": "Compares schema and data across SQL Server databases, generates migration scripts, and highlights drift in the Windows desktop tool Sql Compare 15 Pro.",
-      "stars": 145,
+      "full_name": "Leafclienthawk/devart-dbforge-studio-postgresql-3-full",
+      "html_url": "https://github.com/Leafclienthawk/devart-dbforge-studio-postgresql-3-full",
+      "description": "DbForge Studio for PostgreSQL is a GUI tool that lets developers write, debug, and manage PostgreSQL queries and schemas from one Windows workspace.",
+      "stars": 232,
       "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 59.2,
-      "summary": "Compares schema and data across SQL Server databases, generates migration scripts, and highlights drift in the Windows desktop tool Sql Compare 15 Pro.",
+      "score": 59.4,
+      "summary": "DbForge Studio for PostgreSQL is a GUI tool that lets developers write, debug, and manage PostgreSQL queries and schemas from one Windows workspace.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "farrashaykar/not-just-x",
-      "html_url": "https://github.com/farrashaykar/not-just-x",
-      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
-      "stars": 1167,
-      "language": "JavaScript",
+      "full_name": "KinGao294/voicedive",
+      "html_url": "https://github.com/KinGao294/voicedive",
+      "description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+      "stars": 442,
+      "language": "Swift",
       "categories": [
         "tools"
       ],
-      "score": 59.1,
-      "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No fron",
+      "score": 59.3,
+      "summary": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voi",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "iur33/daybites",
-      "html_url": "https://github.com/iur33/daybites",
-      "description": "食迹 DayBites · 支持图文、语音、多轮修正与确认入账的饮食记录 Agent。Next.js × FastAPI × SQLite",
-      "stars": 68,
-      "language": "Python",
+      "full_name": "xraymemory/shrooms.md",
+      "html_url": "https://github.com/xraymemory/shrooms.md",
+      "description": "LOG IN, TURN ON, FREAK OUT",
+      "stars": 1147,
+      "language": "",
       "categories": [
         "agents"
       ],
-      "score": 62.5,
-      "summary": "食迹 DayBites · 支持图文、语音、多轮修正与确认入账的饮食记录 Agent。Next.js × FastAPI × SQLite",
+      "score": 65.4,
+      "summary": "LOG IN, TURN ON, FREAK OUT",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
