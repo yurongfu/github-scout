@@ -1,74 +1,75 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "repos": [
     {
-      "full_name": "colombo-77/Trapman",
-      "html_url": "https://github.com/colombo-77/Trapman",
-      "description": "Endless honeypot maze for AI attack agents",
-      "stars": 2202,
-      "language": "JavaScript",
+      "full_name": "Ilhamyildiz62/make-mcp",
+      "html_url": "https://github.com/Ilhamyildiz62/make-mcp",
+      "description": "Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.",
+      "stars": 692,
+      "language": "Rust",
       "categories": [
         "agents"
       ],
-      "score": 66.0,
-      "summary": "Endless honeypot maze for AI attack agents",
+      "score": 64.6,
+      "summary": "Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "hyp3rclaw/crayon-humans",
-      "html_url": "https://github.com/hyp3rclaw/crayon-humans",
-      "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
-      "stars": 154,
-      "language": "JavaScript",
+      "full_name": "codelightningcable/jenny-mod-official-hub",
+      "html_url": "https://github.com/codelightningcable/jenny-mod-official-hub",
+      "description": "The official hub for the Jenny Mod (Fapcraft). Clean files, all characters, and Forge 1.18 - 1.21.11 support.",
+      "stars": 132,
+      "language": "Java",
       "categories": [
         "games"
       ],
-      "score": 62.5,
-      "summary": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USD",
+      "score": 61.7,
+      "summary": "The official hub for the Jenny Mod (Fapcraft). Clean files, all characters, and Forge 1.18 - 1.21.11 support.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "Leafclienthawk/devart-dbforge-studio-postgresql-3-full",
-      "html_url": "https://github.com/Leafclienthawk/devart-dbforge-studio-postgresql-3-full",
-      "description": "DbForge Studio for PostgreSQL is a GUI tool that lets developers write, debug, and manage PostgreSQL queries and schemas from one Windows workspace.",
-      "stars": 232,
+      "full_name": "ricardo-komarov02/sql-server-management-express",
+      "html_url": "https://github.com/ricardo-komarov02/sql-server-management-express",
+      "description": "Sql Server Management Express is a lightweight Windows tool that connects to local SQL Server instances and runs queries from a single window.",
+      "stars": 267,
       "language": "Rust",
       "categories": [
         "systems"
       ],
-      "score": 59.4,
-      "summary": "DbForge Studio for PostgreSQL is a GUI tool that lets developers write, debug, and manage PostgreSQL queries and schemas from one Windows workspace.",
+      "score": 58.8,
+      "summary": "Sql Server Management Express is a lightweight Windows tool that connects to local SQL Server instances and runs queries from a single window.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "KinGao294/voicedive",
-      "html_url": "https://github.com/KinGao294/voicedive",
-      "description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
-      "stars": 442,
-      "language": "Swift",
+      "full_name": "adramelech-labs/not-just-x",
+      "html_url": "https://github.com/adramelech-labs/not-just-x",
+      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "stars": 1206,
+      "language": "JavaScript",
       "categories": [
         "tools"
       ],
-      "score": 59.3,
-      "summary": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voi",
+      "score": 58.5,
+      "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No fron",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     },
     {
-      "full_name": "xraymemory/shrooms.md",
-      "html_url": "https://github.com/xraymemory/shrooms.md",
-      "description": "LOG IN, TURN ON, FREAK OUT",
-      "stars": 1147,
-      "language": "",
+      "full_name": "lusor-ai/phone-cli",
+      "html_url": "https://github.com/lusor-ai/phone-cli",
+      "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+      "stars": 801,
+      "language": "Rust",
       "categories": [
-        "agents"
+        "agents",
+        "tools"
       ],
-      "score": 65.4,
-      "summary": "LOG IN, TURN ON, FREAK OUT",
+      "score": 64.1,
+      "summary": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
       "why": "近期出现，符合你关注的技术方向。",
       "build_idea": "Fork 后运行 demo，尝试增添一个小功能并记录基准测试。"
     }
